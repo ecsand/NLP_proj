@@ -1,0 +1,602 @@
+[
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 46.239,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 84.525,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 56.335,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 85.2,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 13.616,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 30.314,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": true,
+    "turns_used": 4,
+    "runtime_seconds": 34.394,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": true,
+    "turns_used": 4,
+    "runtime_seconds": 83.12,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 130.388,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 94.137,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 256.302,
+    "tokens": {
+      "prompt_tokens": 3510,
+      "completion_tokens": 5360,
+      "total_tokens": 8870
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 352.178,
+    "tokens": {
+      "prompt_tokens": 3394,
+      "completion_tokens": 6445,
+      "total_tokens": 9839
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 254.345,
+    "tokens": {
+      "prompt_tokens": 2723,
+      "completion_tokens": 5952,
+      "total_tokens": 8675
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 354.685,
+    "tokens": {
+      "prompt_tokens": 2530,
+      "completion_tokens": 5279,
+      "total_tokens": 7809
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 259.997,
+    "tokens": {
+      "prompt_tokens": 4313,
+      "completion_tokens": 6416,
+      "total_tokens": 10729
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 256.008,
+    "tokens": {
+      "prompt_tokens": 3246,
+      "completion_tokens": 5511,
+      "total_tokens": 8757
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": true,
+    "turns_used": 2,
+    "runtime_seconds": 39.237,
+    "tokens": {
+      "prompt_tokens": 1237,
+      "completion_tokens": 951,
+      "total_tokens": 2188
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 2,
+    "passed": true,
+    "turns_used": 2,
+    "runtime_seconds": 55.362,
+    "tokens": {
+      "prompt_tokens": 1223,
+      "completion_tokens": 1843,
+      "total_tokens": 3066
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 283.072,
+    "tokens": {
+      "prompt_tokens": 2773,
+      "completion_tokens": 6501,
+      "total_tokens": 9274
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 230.808,
+    "tokens": {
+      "prompt_tokens": 2922,
+      "completion_tokens": 6827,
+      "total_tokens": 9749
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 450.997,
+    "tokens": {
+      "prompt_tokens": 1569,
+      "completion_tokens": 4711,
+      "total_tokens": 6280
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 710.373,
+    "tokens": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 1762,
+      "total_tokens": 3507
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 162.993,
+    "tokens": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 397,
+      "total_tokens": 1957
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 238.686,
+    "tokens": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 562,
+      "total_tokens": 2122
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 917.224,
+    "tokens": {
+      "prompt_tokens": 1590,
+      "completion_tokens": 5034,
+      "total_tokens": 6624
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 848.967,
+    "tokens": {
+      "prompt_tokens": 1587,
+      "completion_tokens": 4984,
+      "total_tokens": 6571
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 178.397,
+    "tokens": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 1068,
+      "total_tokens": 2628
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 280.169,
+    "tokens": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 561,
+      "total_tokens": 2121
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 204.81,
+    "tokens": {
+      "prompt_tokens": 1649,
+      "completion_tokens": 206,
+      "total_tokens": 1855
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 226.092,
+    "tokens": {
+      "prompt_tokens": 1554,
+      "completion_tokens": 1212,
+      "total_tokens": 2766
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 348.273,
+    "tokens": {
+      "prompt_tokens": 6651,
+      "completion_tokens": 1948,
+      "total_tokens": 8599
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 364.733,
+    "tokens": {
+      "prompt_tokens": 7468,
+      "completion_tokens": 3194,
+      "total_tokens": 10662
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 425.527,
+    "tokens": {
+      "prompt_tokens": 9854,
+      "completion_tokens": 4481,
+      "total_tokens": 14335
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "MOOSE",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 417.881,
+    "tokens": {
+      "prompt_tokens": 9598,
+      "completion_tokens": 5932,
+      "total_tokens": 15530
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 491.384,
+    "tokens": {
+      "prompt_tokens": 12226,
+      "completion_tokens": 7461,
+      "total_tokens": 19687
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SKIFF",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 460.329,
+    "tokens": {
+      "prompt_tokens": 12438,
+      "completion_tokens": 8192,
+      "total_tokens": 20630
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 572.374,
+    "tokens": {
+      "prompt_tokens": 13903,
+      "completion_tokens": 8192,
+      "total_tokens": 22095
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "CRONE",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 557.802,
+    "tokens": {
+      "prompt_tokens": 13825,
+      "completion_tokens": 8192,
+      "total_tokens": 22017
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 526.698,
+    "tokens": {
+      "prompt_tokens": 12499,
+      "completion_tokens": 8192,
+      "total_tokens": 20691
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "SAVOR",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 4,
+    "runtime_seconds": 552.58,
+    "tokens": {
+      "prompt_tokens": 12186,
+      "completion_tokens": 8192,
+      "total_tokens": 20378
+    }
+  }
+]

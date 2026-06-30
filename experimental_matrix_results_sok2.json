@@ -1,0 +1,719 @@
+[
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 30.304,
+    "tokens": {
+      "prompt_tokens": 716,
+      "completion_tokens": 4,
+      "total_tokens": 720
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The exchange concludes naturally as Betty expresses gratitude for the key and building details, which Coco acknowledges before offering a clear farewell. There are no open questions, unresolved demands, or lingering tensions, confirming the conversation has reached its natural end."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 30.009,
+    "tokens": {
+      "prompt_tokens": 712,
+      "completion_tokens": 4,
+      "total_tokens": 716
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue progresses naturally from initial reactions to practical information sharing, concluding with clear expressions of gratitude and a definitive farewell. There are no open questions or unresolved tensions, marking a complete and natural end to the exchange."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 26.182,
+    "tokens": {
+      "prompt_tokens": 805,
+      "completion_tokens": 4,
+      "total_tokens": 809
+    },
+    "raw_task": {
+      "text_preview": "PARRISH: Eddie?\nSLOANE: Yeah - Bill - How are you?  You okay?\nPARRISH: Fine, fine.  Big doing up her...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The conversation naturally concludes with Sloane firmly declining Parrish's invitation, resolving the immediate topic, and explicitly signaling the end of the call with 'Talk to you Monday. Okay?' There are no unresolved questions or dangling tensions, indicating a complete conversational closure."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 41.452,
+    "tokens": {
+      "prompt_tokens": 812,
+      "completion_tokens": 4,
+      "total_tokens": 816
+    },
+    "raw_task": {
+      "text_preview": "PARRISH: Eddie?\nSLOANE: Yeah - Bill - How are you?  You okay?\nPARRISH: Fine, fine.  Big doing up her...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a natural conclusion as Sloane firmly declines the invitation, sets a clear expectation for future contact ('Talk to you Monday'), and uses a standard conversational sign-off ('Okay?') to end the call. There are no unresolved demands or dangling tensions, confirming the exchange is complete."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 36.286,
+    "tokens": {
+      "prompt_tokens": 721,
+      "completion_tokens": 4,
+      "total_tokens": 725
+    },
+    "raw_task": {
+      "text_preview": "CYNTHIA: Ray did ... and then they closed the set.... everybody's gone. You'd better get down here A...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a natural conclusion as Adam firmly reiterates his decision to leave and delivers a clear conversational sign-off ('I'll call you later'), effectively ending the phone call. There are no open questions, unresolved demands, or dangling tensions that would indicate a premature cut."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 31.348,
+    "tokens": {
+      "prompt_tokens": 721,
+      "completion_tokens": 4,
+      "total_tokens": 725
+    },
+    "raw_task": {
+      "text_preview": "CYNTHIA: Ray did ... and then they closed the set.... everybody's gone. You'd better get down here A...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a natural conclusion as Adam firmly reiterates his decision to leave and ends the exchange with a standard conversational sign-off ('I'll call you later'). Despite Cynthia's persistent pleas, Adam's definitive refusal and explicit statement of departure provide clear closure, leaving no open questions or unresolved demands."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 35.278,
+    "tokens": {
+      "prompt_tokens": 906,
+      "completion_tokens": 4,
+      "total_tokens": 910
+    },
+    "raw_task": {
+      "text_preview": "HAROLD: Let me guess--breakfast is served?\nPENELOPE: No.\nHAROLD: What then?\nPENELOPE: I do not wish ...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on Penelope's intense, unresolved declaration about her newfound awareness and its connection to Harold, leaving the argumentative tension completely dangling without a rebuttal or reaction from him. There are no conversational closure markers, indicating the exchange is still actively escalating."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 28.084,
+    "tokens": {
+      "prompt_tokens": 905,
+      "completion_tokens": 4,
+      "total_tokens": 909
+    },
+    "raw_task": {
+      "text_preview": "HAROLD: Let me guess--breakfast is served?\nPENELOPE: No.\nHAROLD: What then?\nPENELOPE: I do not wish ...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue ends on a strong, unresolved declarative statement from Penelope that directly challenges Harold and introduces new, confrontational information about him. This creates significant dramatic tension and clearly demands a rebuttal or reaction, indicating the conversation is cut short rather than naturally concluded."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 22.989,
+    "tokens": {
+      "prompt_tokens": 724,
+      "completion_tokens": 4,
+      "total_tokens": 728
+    },
+    "raw_task": {
+      "text_preview": "BEN: I got a single room.\nMRS. ROBINSON: That's fine.\nBEN: But there's one thing. The desk clerk see...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on Mrs. Robinson's direct question, leaving Ben's response and the underlying tension completely unresolved. Since there is no conversational closure or reaction to her prompt, the segment is prematurely cut off."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 33.959,
+    "tokens": {
+      "prompt_tokens": 733,
+      "completion_tokens": 4,
+      "total_tokens": 737
+    },
+    "raw_task": {
+      "text_preview": "BEN: I got a single room.\nMRS. ROBINSON: That's fine.\nBEN: But there's one thing. The desk clerk see...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on an open question and unresolved tension, as Mrs. Robinson prompts Ben to reveal something but he has not yet responded. This leaves a clear narrative cliffhanger and unreciprocated demand, indicating the conversation was cut short prematurely."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 37.644,
+    "tokens": {
+      "prompt_tokens": 722,
+      "completion_tokens": 4,
+      "total_tokens": 726
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends with Margie trailing off mid-explanation about John's drinking habits, leaving Helena's reaction or acknowledgment completely absent. Without any conversational closure or natural topic exhaustion, the segment is clearly cut prematurely."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 32.317,
+    "tokens": {
+      "prompt_tokens": 726,
+      "completion_tokens": 4,
+      "total_tokens": 730
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on Margie's descriptive statement about John's drinking, leaving no opportunity for Helena to react or for the topic to naturally conclude. The lack of conversational closure and the trailing ellipsis indicate the exchange is still ongoing and was cut prematurely."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 31.432,
+    "tokens": {
+      "prompt_tokens": 778,
+      "completion_tokens": 4,
+      "total_tokens": 782
+    },
+    "raw_task": {
+      "text_preview": "LOWELL: \"I'm Lowell Bergman, I'm from '60 Minutes.'\" You know, you take the \"60 Minutes\" out of that...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on Sharon's directive advice, leaving Lowell's argumentative stance and emotional tension unresolved without a rebuttal or reaction. There is no conversational closure or indication that the topic has been exhausted, indicating a premature cut."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 34.725,
+    "tokens": {
+      "prompt_tokens": 778,
+      "completion_tokens": 4,
+      "total_tokens": 782
+    },
+    "raw_task": {
+      "text_preview": "LOWELL: \"I'm Lowell Bergman, I'm from '60 Minutes.'\" You know, you take the \"60 Minutes\" out of that...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends abruptly on Sharon's directive, leaving the argumentative tension unresolved and without Lowell's expected rebuttal or reaction. There is no conversational closure or indication that the topic has been exhausted, suggesting the segment was cut prematurely."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 33.411,
+    "tokens": {
+      "prompt_tokens": 857,
+      "completion_tokens": 4,
+      "total_tokens": 861
+    },
+    "raw_task": {
+      "text_preview": "SHERMIN: Hello George.\nFOX: Shermin...\nSHERMIN: What's all this for?\nFOX: We have a new directive. I...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with Fox firmly asserting command and directly addressing Shermin's threat to walk away, effectively resolving the central conflict without leaving any open questions or unresolved tensions. The exchange reaches a natural stopping point as the final decision is delivered and no further rebuttal is expected."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 50.227,
+    "tokens": {
+      "prompt_tokens": 857,
+      "completion_tokens": 4,
+      "total_tokens": 861
+    },
+    "raw_task": {
+      "text_preview": "SHERMIN: Hello George.\nFOX: Shermin...\nSHERMIN: What's all this for?\nFOX: We have a new directive. I...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The conversation ends with Fox directly rebutting Shermin's threat to walk away by firmly stating that Shermin will remain on the mission regardless. This final line resolves the argument over authority and the new directive, exhausting the immediate topic without leaving any open questions or unresolved tension."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 42.766,
+    "tokens": {
+      "prompt_tokens": 690,
+      "completion_tokens": 4,
+      "total_tokens": 694
+    },
+    "raw_task": {
+      "text_preview": "MRS. TEMPLETON: For the Dupont Chair.  I swear.  I'm becoming the nosy old lady I used to run from a...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue reaches a natural conclusion as Claire acknowledges the past tension but dismisses it with 'We're fine,' effectively wrapping up the topic and addressing Mrs. Templeton's concern without leaving any open questions or unresolved emotional beats."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 29.007,
+    "tokens": {
+      "prompt_tokens": 690,
+      "completion_tokens": 4,
+      "total_tokens": 694
+    },
+    "raw_task": {
+      "text_preview": "MRS. TEMPLETON: For the Dupont Chair.  I swear.  I'm becoming the nosy old lady I used to run from a...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The exchange addresses a past moment of tension, which Claire acknowledges before explicitly minimizing it with 'We're fine.' This functions as a clear conversational closure that exhausts the immediate topic and leaves no open questions or unresolved tension."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 26.666,
+    "tokens": {
+      "prompt_tokens": 734,
+      "completion_tokens": 4,
+      "total_tokens": 738
+    },
+    "raw_task": {
+      "text_preview": "BRUCE: All right, dear.\nHILDY: Wait a minute, Bruce. Have you got that money?\nBRUCE: The five hundre...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue reaches a natural conclusion as the request for money is fully resolved, ending with reciprocal cautionary remarks that function as a clear conversational sign-off. There are no open questions, unresolved demands, or dangling tensions left pending."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 37.576,
+    "tokens": {
+      "prompt_tokens": 736,
+      "completion_tokens": 4,
+      "total_tokens": 740
+    },
+    "raw_task": {
+      "text_preview": "BRUCE: All right, dear.\nHILDY: Wait a minute, Bruce. Have you got that money?\nBRUCE: The five hundre...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue resolves the central request for money, with Bruce handing it over and both characters exchanging mutual well-wishes. This exchange provides clear conversational closure with no unresolved questions or dangling tensions, indicating a natural conclusion."
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 50.231,
+    "tokens": {
+      "prompt_tokens": 1016,
+      "completion_tokens": 4,
+      "total_tokens": 1020
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (4, 4) facing West (2), the agent executes the 'forward' action, moving 1 step in the negative x direction to (3, 4). Since the target cell (3, 4) is unoccupied, the move is successful.",
+    "target": "((3, 4), 2)",
+    "output": "step_by_step_coordinate_tracking=\"Starting at (4, 4) facing West (2), the agent executes the 'forward' action, moving 1 step in the negative x direction to (3, 4). Since the target cell (3, 4) is unoccupied, the move is successful.\" predicted_final_x=3 predicted_final_y=4 predicted_final_dir=2"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 44.077,
+    "tokens": {
+      "prompt_tokens": 1028,
+      "completion_tokens": 4,
+      "total_tokens": 1032
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (4, 4) facing West (direction index 2), the agent executes the 'forward' action. This moves the agent 1 step in the negative x direction to (3, 4). The path is clear because the blue box is located at (2, 4), not (3, 4).",
+    "target": "((3, 4), 2)",
+    "output": "step_by_step_coordinate_tracking=\"Starting at (4, 4) facing West (direction index 2), the agent executes the 'forward' action. This moves the agent 1 step in the negative x direction to (3, 4). The path is clear because the blue box is located at (2, 4), not (3, 4).\" predicted_final_x=3 predicted_final_y=4 predicted_final_dir=2"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 30.789,
+    "tokens": {
+      "prompt_tokens": 1018,
+      "completion_tokens": 4,
+      "total_tokens": 1022
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (2, 4) facing North (3), the 'right' action turns the agent 90 degrees clockwise to face East (0). The subsequent 'forward' action moves the agent one step in the East direction to the coordinate (3, 4).",
+    "target": "((3, 4), 0)",
+    "output": "step_by_step_coordinate_tracking=\"Starting at (2, 4) facing North (3), the 'right' action turns the agent 90 degrees clockwise to face East (0). The subsequent 'forward' action moves the agent one step in the East direction to the coordinate (3, 4).\" predicted_final_x=3 predicted_final_y=4 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 40.711,
+    "tokens": {
+      "prompt_tokens": 1020,
+      "completion_tokens": 4,
+      "total_tokens": 1024
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (2, 4) facing North (3). The 'right' action turns the agent 90 degrees clockwise to face East (0). The 'forward' action moves the agent 1 step in the East direction, updating the x-coordinate by +1 to reach (3, 4).",
+    "target": "((3, 4), 0)",
+    "output": "step_by_step_coordinate_tracking=\"Starting at (2, 4) facing North (3). The 'right' action turns the agent 90 degrees clockwise to face East (0). The 'forward' action moves the agent 1 step in the East direction, updating the x-coordinate by +1 to reach (3, 4).\" predicted_final_x=3 predicted_final_y=4 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 47.319,
+    "tokens": {
+      "prompt_tokens": 1022,
+      "completion_tokens": 4,
+      "total_tokens": 1026
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (2, 3) facing North (3), the agent moves forward to (2, 2). It then turns right to face East (0) and moves forward twice, passing through (3, 2) to arrive at (4, 2).",
+    "target": "((4, 2), 0)",
+    "output": "step_by_step_coordinate_tracking='Starting at (2, 3) facing North (3), the agent moves forward to (2, 2). It then turns right to face East (0) and moves forward twice, passing through (3, 2) to arrive at (4, 2).' predicted_final_x=4 predicted_final_y=2 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 92.434,
+    "tokens": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 4,
+      "total_tokens": 1010
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Start at (2,3) facing North (3). Forward moves to (2,2). Right turn changes direction to East (0). Forward moves to (3,2). Forward moves to (4,2).",
+    "target": "((4, 2), 0)",
+    "output": "step_by_step_coordinate_tracking='Start at (2,3) facing North (3). Forward moves to (2,2). Right turn changes direction to East (0). Forward moves to (3,2). Forward moves to (4,2).' predicted_final_x=4 predicted_final_y=2 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 94.712,
+    "tokens": {
+      "prompt_tokens": 919,
+      "completion_tokens": 859,
+      "total_tokens": 1778
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((2, 5), 2)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 101.167,
+    "tokens": {
+      "prompt_tokens": 1016,
+      "completion_tokens": 4,
+      "total_tokens": 1020
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (3, 2) facing South (1), the agent moves forward three times to reach (3, 5), turns right to face West (2), and moves forward once to arrive at (2, 5).",
+    "target": "((2, 5), 2)",
+    "output": "step_by_step_coordinate_tracking='Starting at (3, 2) facing South (1), the agent moves forward three times to reach (3, 5), turns right to face West (2), and moves forward once to arrive at (2, 5).' predicted_final_x=2 predicted_final_y=5 predicted_final_dir=2"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 48.411,
+    "tokens": {
+      "prompt_tokens": 1022,
+      "completion_tokens": 4,
+      "total_tokens": 1026
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (2, 5) facing North (3), the agent moves forward to (2, 4), then forward again to (2, 3). It turns right to face East (0) and moves forward one step to reach (3, 3).",
+    "target": "((3, 3), 0)",
+    "output": "step_by_step_coordinate_tracking='Starting at (2, 5) facing North (3), the agent moves forward to (2, 4), then forward again to (2, 3). It turns right to face East (0) and moves forward one step to reach (3, 3).' predicted_final_x=3 predicted_final_y=3 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 44.23,
+    "tokens": {
+      "prompt_tokens": 1046,
+      "completion_tokens": 4,
+      "total_tokens": 1050
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "Starting at (2, 5) facing North (3). The first 'forward' action moves the agent to (2, 4). The second 'forward' action moves the agent to (2, 3). The 'right' action turns the agent 90 degrees clockwise to face East (0). The final 'forward' action moves the agent to (3, 3).",
+    "target": "((3, 3), 0)",
+    "output": "step_by_step_coordinate_tracking=\"Starting at (2, 5) facing North (3). The first 'forward' action moves the agent to (2, 4). The second 'forward' action moves the agent to (2, 3). The 'right' action turns the agent 90 degrees clockwise to face East (0). The final 'forward' action moves the agent to (3, 3).\" predicted_final_x=3 predicted_final_y=3 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 298.637,
+    "tokens": {
+      "prompt_tokens": 1531,
+      "completion_tokens": 2048,
+      "total_tokens": 3579
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((13, 5), 2)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 297.096,
+    "tokens": {
+      "prompt_tokens": 1531,
+      "completion_tokens": 2048,
+      "total_tokens": 3579
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((13, 5), 2)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 288.084,
+    "tokens": {
+      "prompt_tokens": 1501,
+      "completion_tokens": 2048,
+      "total_tokens": 3549
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((12, 17), 1)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 262.939,
+    "tokens": {
+      "prompt_tokens": 3385,
+      "completion_tokens": 2048,
+      "total_tokens": 5433
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((8, 15), 2)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 263.636,
+    "tokens": {
+      "prompt_tokens": 3385,
+      "completion_tokens": 2048,
+      "total_tokens": 5433
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": false
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((8, 15), 2)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 260.681,
+    "tokens": {
+      "prompt_tokens": 1803,
+      "completion_tokens": 2048,
+      "total_tokens": 3851
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": true
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((12, 18), 0)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "solver_critic",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 264.597,
+    "tokens": {
+      "prompt_tokens": 1803,
+      "completion_tokens": 2048,
+      "total_tokens": 3851
+    },
+    "coordinates_matched": {
+      "x": false,
+      "y": false,
+      "dir": true
+    },
+    "trace_log": "Emergency parsing fallback applied.",
+    "target": "((12, 18), 0)",
+    "output": "step_by_step_coordinate_tracking='Emergency parsing fallback applied.' predicted_final_x=0 predicted_final_y=0 predicted_final_dir=0"
+  }
+]

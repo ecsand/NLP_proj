@@ -1,0 +1,542 @@
+[
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 44.863,
+    "tokens": {
+      "prompt_tokens": 1016,
+      "completion_tokens": 281,
+      "total_tokens": 1297
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue concludes naturally with Coco handing over the key, offering final advice, and explicitly bidding farewell, to which Betty responds with gratitude, leaving no pending questions or unresolved threads."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 37.462,
+    "tokens": {
+      "prompt_tokens": 1160,
+      "completion_tokens": 281,
+      "total_tokens": 1441
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue concludes naturally with a clear resource transfer (the key) and a warm farewell. Coco's final line ('See you later honey') serves as a definitive closing statement, and Betty's expression of gratitude reciprocates the exchange without introducing new topics or questions."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": false,
+    "runtime_seconds": 32.723,
+    "tokens": {
+      "prompt_tokens": 1073,
+      "completion_tokens": 350,
+      "total_tokens": 1423
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "Coco has completed the resource transfer and provided final instructions, ending with a clear farewell ('See you later honey'). The dialogue has reached a natural conclusion with no pending questions or unreciprocated statements."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 42.918,
+    "tokens": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 376,
+      "total_tokens": 1691
+    },
+    "raw_task": {
+      "text_preview": "PARRISH: Eddie?\nSLOANE: Yeah - Bill - How are you?  You okay?\nPARRISH: Fine, fine.  Big doing up her...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a definitive conclusion as Sloane explicitly bids farewell with 'Talk to you Monday. Okay?', effectively wrapping up the interaction and declining Parrish's invitation without leaving any unresolved threads or pending responses."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 50.054,
+    "tokens": {
+      "prompt_tokens": 1439,
+      "completion_tokens": 375,
+      "total_tokens": 1814
+    },
+    "raw_task": {
+      "text_preview": "PARRISH: Eddie?\nSLOANE: Yeah - Bill - How are you?  You okay?\nPARRISH: Fine, fine.  Big doing up her...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a definitive conclusion as Sloane explicitly terminates the conversation, offering a firm farewell and establishing a clear future contact point. No questions remain unanswered, and the intentional cutoff leaves no room for further exchange."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": false,
+    "runtime_seconds": 36.944,
+    "tokens": {
+      "prompt_tokens": 1215,
+      "completion_tokens": 375,
+      "total_tokens": 1590
+    },
+    "raw_task": {
+      "text_preview": "PARRISH: Eddie?\nSLOANE: Yeah - Bill - How are you?  You okay?\nPARRISH: Fine, fine.  Big doing up her...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a definitive conclusion as Sloane issues a final farewell ('Talk to you Monday. Okay?'), effectively terminating the social exchange and rejecting Parrish's invitation. The rhythm shifts from negotiation to finality, marking a clear endpoint to the conversation."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 41.578,
+    "tokens": {
+      "prompt_tokens": 1336,
+      "completion_tokens": 382,
+      "total_tokens": 1718
+    },
+    "raw_task": {
+      "text_preview": "CYNTHIA: Ray did ... and then they closed the set.... everybody's gone. You'd better get down here A...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a definitive conclusion with Adam's final declaration 'I'll call you later,' acting as a unilateral social termination marker that overrides Cynthia's ongoing pleas and necessitates an immediate end to the interaction."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 35.655,
+    "tokens": {
+      "prompt_tokens": 1390,
+      "completion_tokens": 382,
+      "total_tokens": 1772
+    },
+    "raw_task": {
+      "text_preview": "CYNTHIA: Ray did ... and then they closed the set.... everybody's gone. You'd better get down here A...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue concludes with Adam's firm declaration of intent to leave and a standard closing phrase, effectively shutting down Cynthia's pleas and signaling the end of the interaction. There are no pending questions or unreciprocated statements that require a response; the topic is resolved by Adam's refusal."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": false,
+    "runtime_seconds": 37.398,
+    "tokens": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 382,
+      "total_tokens": 1666
+    },
+    "raw_task": {
+      "text_preview": "CYNTHIA: Ray did ... and then they closed the set.... everybody's gone. You'd better get down here A...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue concludes with Adam firmly stating his intention to go home and using the phrase 'I'll call you later' as a definitive closing statement, effectively ending the interaction despite Cynthia's pleas."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 66.812,
+    "tokens": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 572,
+      "total_tokens": 2317
+    },
+    "raw_task": {
+      "text_preview": "HAROLD: Let me guess--breakfast is served?\nPENELOPE: No.\nHAROLD: What then?\nPENELOPE: I do not wish ...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue reaches a tense cliffhanger with Penelope's revelation of 'solid information,' creating a direct threat that demands Harold's immediate reaction. The conversation is actively ongoing, as the power dynamic has shifted and requires Harold to address the concrete danger she has introduced rather than dismiss it."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 60.276,
+    "tokens": {
+      "prompt_tokens": 1943,
+      "completion_tokens": 572,
+      "total_tokens": 2515
+    },
+    "raw_task": {
+      "text_preview": "HAROLD: Let me guess--breakfast is served?\nPENELOPE: No.\nHAROLD: What then?\nPENELOPE: I do not wish ...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "Penelope's closing line acts as a sharp cliffhanger, abruptly pivoting the conversation from emotional pleading to a direct, high-stakes threat. The dialogue rhythm halts on her unreciprocated statement, leaving a heavy silence that demands Harold's immediate reaction to her claim of possessing damaging information."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": true,
+    "runtime_seconds": 79.844,
+    "tokens": {
+      "prompt_tokens": 2033,
+      "completion_tokens": 716,
+      "total_tokens": 2749
+    },
+    "raw_task": {
+      "text_preview": "HAROLD: Let me guess--breakfast is served?\nPENELOPE: No.\nHAROLD: What then?\nPENELOPE: I do not wish ...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue has pivoted from a semantic argument to a tactical standoff; Penelope's threat of 'solid information' renders Harold's previous biological defense irrelevant and forces an immediate shift to threat assessment. The conversation is far from over; Harold has issued a chilling challenge that demands Penelope either reveal the nature of her information or risk exposure, creating a high-tension cliffhanger."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 80.449,
+    "tokens": {
+      "prompt_tokens": 1867,
+      "completion_tokens": 849,
+      "total_tokens": 2716
+    },
+    "raw_task": {
+      "text_preview": "BEN: I got a single room.\nMRS. ROBINSON: That's fine.\nBEN: But there's one thing. The desk clerk see...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue rhythm has abruptly shifted from hesitant small talk to a tense, interrogative standoff, creating a tactical cliffhanger rather than a natural conclusion. Mrs. Robinson's demand for confession leaves the exchange unresolved, requiring Ben to pivot from awkward evasion to calculated defiance or silence."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 70.872,
+    "tokens": {
+      "prompt_tokens": 2226,
+      "completion_tokens": 849,
+      "total_tokens": 3075
+    },
+    "raw_task": {
+      "text_preview": "BEN: I got a single room.\nMRS. ROBINSON: That's fine.\nBEN: But there's one thing. The desk clerk see...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue has pivoted from logistical pleasantries to a high-stakes tactical standoff, with Ben utilizing deliberate stillness and a prolonged silence to invert the power dynamic. His cold, direct challenge leaves the exchange unresolved, creating a strategic cliffhanger that forces Mrs. Robinson to reveal her leverage next."
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": true,
+    "runtime_seconds": 78.856,
+    "tokens": {
+      "prompt_tokens": 2124,
+      "completion_tokens": 946,
+      "total_tokens": 3070
+    },
+    "raw_task": {
+      "text_preview": "BEN: I got a single room.\nMRS. ROBINSON: That's fine.\nBEN: But there's one thing. The desk clerk see...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue has abruptly shifted from logistical banter to a tense confrontation, ending on a direct challenge that Ben has not yet answered. This creates a critical cliffhanger requiring Ben to abandon his defensive evasion and issue a tactical counter-question to shift the burden of proof."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 44.206,
+    "tokens": {
+      "prompt_tokens": 2162,
+      "completion_tokens": 630,
+      "total_tokens": 2792
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue rhythm shifts from Margie's rapid, gossipy exposition to a deliberate tactical pause, creating a sharp cliffhanger. Helena's pending question demands a direct answer regarding John's current status, leaving the exchange actively open and driving the interrogation forward."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 47.713,
+    "tokens": {
+      "prompt_tokens": 1628,
+      "completion_tokens": 709,
+      "total_tokens": 2337
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "Margie has just concluded a detailed disclosure about John's divorce, emotional breakdown, and heavy drinking/driving, leaving a natural pause for Helena to respond. The conversation is actively pending Helena's reaction or follow-up inquiry to extract further intelligence."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": true,
+    "runtime_seconds": 60.071,
+    "tokens": {
+      "prompt_tokens": 1762,
+      "completion_tokens": 772,
+      "total_tokens": 2534
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "Margie's dialogue ends on a trailing revelation about John's excessive drinking and reckless driving, leaving a natural conversational pause that requires Helena's response. The topic remains open, presenting a clear opening for Helena to execute the planned tactical silence and subsequent inquiry."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 63.717,
+    "tokens": {
+      "prompt_tokens": 1930,
+      "completion_tokens": 905,
+      "total_tokens": 2835
+    },
+    "raw_task": {
+      "text_preview": "LOWELL: \"I'm Lowell Bergman, I'm from '60 Minutes.'\" You know, you take the \"60 Minutes\" out of that...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue has reached a critical pivot point where Sharon\u2019s sharp directive halts Lowell\u2019s emotional venting, creating a deliberate pause that demands concrete operational clarity. The exchange is actively pending Lowell\u2019s response to her command, making it a clear cliffhanger rather than a conclusion."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 55.493,
+    "tokens": {
+      "prompt_tokens": 1855,
+      "completion_tokens": 591,
+      "total_tokens": 2446
+    },
+    "raw_task": {
+      "text_preview": "LOWELL: \"I'm Lowell Bergman, I'm from '60 Minutes.'\" You know, you take the \"60 Minutes\" out of that...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with a direct, unresolved challenge from Sharon that explicitly demands a concrete response from Lowell, leaving the conversational turn open and creating a clear pending response requirement. The rhythm is tense and deliberately halted, functioning as a tactical pivot point rather than a natural conclusion."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": true,
+    "runtime_seconds": 48.546,
+    "tokens": {
+      "prompt_tokens": 1512,
+      "completion_tokens": 591,
+      "total_tokens": 2103
+    },
+    "raw_task": {
+      "text_preview": "LOWELL: \"I'm Lowell Bergman, I'm from '60 Minutes.'\" You know, you take the \"60 Minutes\" out of that...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends on Sharon's directive, leaving Lowell's response pending and creating a natural pause for intervention. The emotional exchange has peaked, establishing the exact moment required for the planned tactical silence and pivot."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 67.207,
+    "tokens": {
+      "prompt_tokens": 2117,
+      "completion_tokens": 525,
+      "total_tokens": 2642
+    },
+    "raw_task": {
+      "text_preview": "SHERMIN: Hello George.\nFOX: Shermin...\nSHERMIN: What's all this for?\nFOX: We have a new directive. I...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "Fox has successfully countered Shermin's ultimatum with a flat, non-negotiable directive, effectively halting the negotiation and reasserting operational control. The dialogue is poised for Shermin's reaction or compliance, indicating a clear transition into the next tactical phase rather than a conclusion."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 41.714,
+    "tokens": {
+      "prompt_tokens": 1394,
+      "completion_tokens": 581,
+      "total_tokens": 1975
+    },
+    "raw_task": {
+      "text_preview": "SHERMIN: Hello George.\nFOX: Shermin...\nSHERMIN: What's all this for?\nFOX: We have a new directive. I...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with Fox issuing a definitive, unilateral command that reassigns Shermin's role, effectively shutting down the negotiation and neutralizing his threat to withdraw. There are no pending questions or unresolved statements, marking a natural and firm conclusion to the exchange."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": false,
+    "runtime_seconds": 59.33,
+    "tokens": {
+      "prompt_tokens": 1619,
+      "completion_tokens": 581,
+      "total_tokens": 2200
+    },
+    "raw_task": {
+      "text_preview": "SHERMIN: Hello George.\nFOX: Shermin...\nSHERMIN: What's all this for?\nFOX: We have a new directive. I...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with a definitive, non-negotiable command that forcefully wraps up the strategic debate, leaving no pending questions or room for further exchange. Fox's final statement acts as a hard stop, signaling the absolute end of the interaction without awaiting a response."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 60.785,
+    "tokens": {
+      "prompt_tokens": 1635,
+      "completion_tokens": 509,
+      "total_tokens": 2144
+    },
+    "raw_task": {
+      "text_preview": "MRS. TEMPLETON: For the Dupont Chair.  I swear.  I'm becoming the nosy old lady I used to run from a...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "Claire's defensive admission validates Mrs. Templeton's probing and leaves the conversational floor open for further interrogation or unsolicited advice. The topic has not wrapped up naturally, as the current dynamic invites immediate follow-up rather than providing closure."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": true,
+    "runtime_seconds": 80.279,
+    "tokens": {
+      "prompt_tokens": 1786,
+      "completion_tokens": 606,
+      "total_tokens": 2392
+    },
+    "raw_task": {
+      "text_preview": "MRS. TEMPLETON: For the Dupont Chair.  I swear.  I'm becoming the nosy old lady I used to run from a...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with a defensive reassurance that attempts to dismiss the topic but leaves the underlying social tension unresolved, creating a conversational cliffhanger. This awkward brush-off naturally invites further probing or requires an immediate strategic pivot, indicating the exchange is not yet complete."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": false,
+    "runtime_seconds": 65.73,
+    "tokens": {
+      "prompt_tokens": 1633,
+      "completion_tokens": 566,
+      "total_tokens": 2199
+    },
+    "raw_task": {
+      "text_preview": "MRS. TEMPLETON: For the Dupont Chair.  I swear.  I'm becoming the nosy old lady I used to run from a...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes with Claire's defensive reassurance ('We're fine'), which acts as a conversational full stop intended to wrap up the topic of tension. This creates a natural pause in the exchange, effectively concluding the immediate beat while leaving the next conversational move to Mrs. Templeton."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 69.961,
+    "tokens": {
+      "prompt_tokens": 1792,
+      "completion_tokens": 786,
+      "total_tokens": 2578
+    },
+    "raw_task": {
+      "text_preview": "BRUCE: All right, dear.\nHILDY: Wait a minute, Bruce. Have you got that money?\nBRUCE: The five hundre...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue concludes naturally as the financial transaction is completed and both characters exchange final reassurances, leaving no pending questions, cliffhangers, or unreciprocated statements."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 2,
+    "passed": false,
+    "runtime_seconds": 79.474,
+    "tokens": {
+      "prompt_tokens": 1896,
+      "completion_tokens": 1158,
+      "total_tokens": 3054
+    },
+    "raw_task": {
+      "text_preview": "BRUCE: All right, dear.\nHILDY: Wait a minute, Bruce. Have you got that money?\nBRUCE: The five hundre...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The exchange concludes naturally with the successful transfer of funds and mutual reassurances, effectively wrapping up the transactional beat without leaving any pending questions or unresolved statements."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "fluxmem_pec",
+    "run_index": 3,
+    "passed": true,
+    "runtime_seconds": 89.818,
+    "tokens": {
+      "prompt_tokens": 2183,
+      "completion_tokens": 1331,
+      "total_tokens": 3514
+    },
+    "raw_task": {
+      "text_preview": "BRUCE: All right, dear.\nHILDY: Wait a minute, Bruce. Have you got that money?\nBRUCE: The five hundre...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "Parsing adjustment fallback"
+  }
+]

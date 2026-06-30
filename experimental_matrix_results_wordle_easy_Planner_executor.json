@@ -1,0 +1,77 @@
+[
+  {
+    "task": "wordle",
+    "target_word": "WHICH",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 6,
+    "runtime_seconds": 390.216,
+    "tokens": {
+      "prompt_tokens": 5034,
+      "completion_tokens": 9222,
+      "total_tokens": 14256
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "THEIR",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 6,
+    "runtime_seconds": 530.525,
+    "tokens": {
+      "prompt_tokens": 5840,
+      "completion_tokens": 10724,
+      "total_tokens": 16564
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "WOULD",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 6,
+    "runtime_seconds": 398.476,
+    "tokens": {
+      "prompt_tokens": 4835,
+      "completion_tokens": 11137,
+      "total_tokens": 15972
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "ABOUT",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 6,
+    "runtime_seconds": 528.955,
+    "tokens": {
+      "prompt_tokens": 6033,
+      "completion_tokens": 9896,
+      "total_tokens": 15929
+    }
+  },
+  {
+    "task": "wordle",
+    "target_word": "OTHER",
+    "difficulty": "easy",
+    "architecture": "planner_executor",
+    "run_index": 1,
+    "passed": true,
+    "turns_used": 2,
+    "runtime_seconds": 320.242,
+    "tokens": {
+      "prompt_tokens": 2087,
+      "completion_tokens": 1466,
+      "total_tokens": 3553
+    }
+  }
+]

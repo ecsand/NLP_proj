@@ -1,0 +1,17 @@
+[
+  {
+    "task": "wordle",
+    "target_word": "OTHER",
+    "difficulty": "easy",
+    "architecture": "fluxmem_pec",
+    "run_index": 1,
+    "passed": true,
+    "turns_used": 4,
+    "runtime_seconds": 385.707,
+    "tokens": {
+      "prompt_tokens": 7958,
+      "completion_tokens": 1559,
+      "total_tokens": 9517
+    }
+  }
+]

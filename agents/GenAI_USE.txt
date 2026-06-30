@@ -1,0 +1,6 @@
+Literature Review - Gemini - helped me find sources for the solver-critic architecture. 
+Agent Architecture - Gemini - Helped me with the implementation and understanding of some of the ideas in the related works (eg. FluxMem). 
+Prompt/Schema writing - Gemini - helped me put my ideas for the schemas and the prompts into clear, concise sentences.
+Experiment Design - Gemini - Helped me design the Wordle and Octordle tasks. Helped me design the structure experimental pipeline.
+Code Cleanup And Debugging - Gemini - Helped with the cleanup of my messier programs, debugging and introducing error handling. Added comments.
+Analysis - Gemini - Helped design matplotlib plots. 

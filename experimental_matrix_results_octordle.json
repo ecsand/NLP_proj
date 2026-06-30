@@ -1,0 +1,242 @@
+[
+  {
+    "task": "octordle",
+    "target_words": [
+      "FOYER",
+      "MOOSE",
+      "SKIFF",
+      "CRONE",
+      "SAVOR",
+      "GLASS",
+      "SERUM",
+      "LYMPH"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 972.07,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "FOYER",
+      "MOOSE",
+      "SKIFF",
+      "CRONE",
+      "SAVOR",
+      "GLASS",
+      "SERUM",
+      "LYMPH"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 201.744,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "SLINK",
+      "CLOTH",
+      "CORAL",
+      "RANGE",
+      "DEBUG",
+      "CUTIE",
+      "SHAME",
+      "RHINO"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 233.938,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "SLINK",
+      "CLOTH",
+      "CORAL",
+      "RANGE",
+      "DEBUG",
+      "CUTIE",
+      "SHAME",
+      "RHINO"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 533.598,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "RINSE",
+      "PLIER",
+      "ERASE",
+      "LUMEN",
+      "VYING",
+      "QUITE",
+      "AFOOT",
+      "STOIC"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 243.41,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "RINSE",
+      "PLIER",
+      "ERASE",
+      "LUMEN",
+      "VYING",
+      "QUITE",
+      "AFOOT",
+      "STOIC"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 162.524,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "VISOR",
+      "FUDGE",
+      "STAGE",
+      "OVOID",
+      "OLDER",
+      "SUITE",
+      "SWORE",
+      "ADORE"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 170.141,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "VISOR",
+      "FUDGE",
+      "STAGE",
+      "OVOID",
+      "OLDER",
+      "SUITE",
+      "SWORE",
+      "ADORE"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 302.686,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "CLEFT",
+      "OUGHT",
+      "SCALE",
+      "AISLE",
+      "LOOSE",
+      "SALVO",
+      "SNACK",
+      "SCARY"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 247.793,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "CLEFT",
+      "OUGHT",
+      "SCALE",
+      "AISLE",
+      "LOOSE",
+      "SALVO",
+      "SNACK",
+      "SCARY"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 2,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 389.336,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  }
+]

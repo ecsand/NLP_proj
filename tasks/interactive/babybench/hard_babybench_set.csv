@@ -1,0 +1,1974 @@
+,level_name,seed,env_description,initial_state,action_sequence,target_state
+7884,BabyAI-BossLevel-v0,385,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (13, 1)
+- Agent facing direction: west (toward (12, 1))
+- Objects in environment:
+  - key, color=green, position=(11, 1)
+  - box, color=blue, position=(5, 3)
+  - box, color=blue, position=(20, 4)
+  - box, color=green, position=(12, 5)
+  - box, color=grey, position=(13, 5)
+  - door, color=yellow, position=(14, 5), locked=False
+  - door, color=purple, position=(7, 6), locked=False
+  - door, color=blue, position=(11, 7), locked=False
+  - door, color=blue, position=(18, 7), locked=False
+  - ball, color=red, position=(8, 8)
+  - ball, color=blue, position=(11, 8)
+  - box, color=grey, position=(2, 9)
+  - door, color=grey, position=(7, 9), locked=False
+  - key, color=blue, position=(13, 10)
+  - box, color=blue, position=(19, 10)
+  - ball, color=green, position=(20, 10)
+  - ball, color=green, position=(4, 11)
+  - ball, color=yellow, position=(20, 12)
+  - box, color=purple, position=(13, 13)
+  - door, color=red, position=(14, 13), locked=False
+  - door, color=purple, position=(5, 14), locked=False
+  - ball, color=red, position=(13, 15)
+  - key, color=red, position=(15, 15)
+  - ball, color=yellow, position=(2, 19)
+  - door, color=purple, position=(7, 19), locked=False
+  - door, color=green, position=(14, 19), locked=False
+  - box, color=grey, position=(19, 20)
+- Mission: 'pick up the blue ball and go to a yellow ball, then go to a box on your left'","((13, 1), 2)","forward, left, forward, forward, forward, right, forward, left, forward, forward, toggle, forward, pickup, drop, right, right, forward, right, forward, forward, left, pickup, left, forward, forward, drop, right, right, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, forward, right, forward, toggle, forward, forward, forward, forward, forward, forward, left, forward, left, forward, left, forward, right, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward","((13, 5), 2)"
+7880,BabyAI-BossLevel-v0,381,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (18, 17)
+- Agent facing direction: west (toward (17, 17))
+- Objects in environment:
+  - box, color=grey, position=(2, 1)
+  - key, color=red, position=(19, 1)
+  - ball, color=blue, position=(1, 2)
+  - ball, color=red, position=(10, 4)
+  - door, color=yellow, position=(14, 4), locked=False
+  - key, color=green, position=(19, 4)
+  - door, color=grey, position=(7, 5), locked=False
+  - ball, color=purple, position=(5, 6)
+  - key, color=blue, position=(10, 6)
+  - box, color=yellow, position=(16, 6)
+  - door, color=purple, position=(5, 7), locked=False
+  - door, color=red, position=(13, 7), locked=False
+  - door, color=green, position=(17, 7), locked=False
+  - key, color=grey, position=(9, 8)
+  - ball, color=red, position=(6, 9)
+  - key, color=green, position=(9, 10)
+  - ball, color=blue, position=(20, 10)
+  - key, color=grey, position=(6, 11)
+  - door, color=green, position=(14, 11), locked=False
+  - door, color=purple, position=(7, 13), locked=False
+  - key, color=grey, position=(10, 13)
+  - door, color=yellow, position=(3, 14), locked=False
+  - door, color=blue, position=(20, 14), locked=False
+  - ball, color=green, position=(8, 16)
+  - door, color=blue, position=(14, 16), locked=True
+  - key, color=blue, position=(17, 16)
+  - ball, color=red, position=(2, 17)
+  - ball, color=grey, position=(3, 17)
+  - key, color=grey, position=(4, 20)
+- Mission: 'put a key next to a box and put a grey key next to a box after you pick up the yellow box'","((18, 17), 2)","right, forward, forward, right, forward, forward, left, toggle, forward, forward, forward, forward, left, forward, forward, forward, right, forward, forward, forward, toggle, forward, forward, left, pickup, drop, right, forward, forward, right, forward, pickup, right, forward, forward, right, drop, right, forward, forward, left, forward, forward, forward, toggle, forward, forward, left, forward, forward, toggle, forward, forward, right, forward, forward, forward, pickup, left, left, forward, forward, forward, left, forward, forward, forward, forward, right, forward, forward, forward, right, drop","((16, 4), 1)"
+7632,BabyAI-BossLevel-v0,133,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (16, 13)
+- Agent facing direction: north (toward (16, 12))
+- Objects in environment:
+  - box, color=red, position=(6, 1)
+  - door, color=purple, position=(14, 1), locked=False
+  - key, color=green, position=(2, 2)
+  - door, color=red, position=(7, 4), locked=False
+  - ball, color=purple, position=(6, 6)
+  - door, color=red, position=(6, 7), locked=False
+  - door, color=grey, position=(11, 7), locked=False
+  - door, color=green, position=(16, 7), locked=False
+  - door, color=red, position=(7, 10), locked=False
+  - box, color=yellow, position=(16, 10)
+  - ball, color=yellow, position=(18, 10)
+  - key, color=purple, position=(4, 11)
+  - door, color=red, position=(14, 11), locked=False
+  - key, color=grey, position=(15, 11)
+  - box, color=purple, position=(19, 11)
+  - key, color=green, position=(9, 12)
+  - ball, color=yellow, position=(3, 13)
+  - ball, color=blue, position=(18, 13)
+  - door, color=green, position=(12, 14), locked=False
+  - door, color=purple, position=(18, 14), locked=False
+  - box, color=blue, position=(11, 15)
+  - ball, color=red, position=(9, 16)
+  - door, color=blue, position=(14, 16), locked=False
+  - door, color=blue, position=(7, 17), locked=False
+  - ball, color=yellow, position=(16, 17)
+  - ball, color=yellow, position=(11, 18)
+  - ball, color=purple, position=(12, 18)
+  - box, color=purple, position=(19, 19)
+  - ball, color=green, position=(16, 20)
+- Mission: 'pick up a ball after you put the grey key in front of you next to the grey door and open a green door'","((16, 13), 3)","forward, forward, left, pickup, forward, toggle, forward, forward, forward, forward, right, forward, forward, drop, right, forward, right, forward, forward, forward, forward, toggle, forward, forward, forward, forward, pickup","((12, 17), 1)"
+7810,BabyAI-BossLevel-v0,311,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (1, 16)
+- Agent facing direction: west (toward (0, 16))
+- Objects in environment:
+  - door, color=green, position=(14, 2), locked=False
+  - ball, color=blue, position=(19, 2)
+  - door, color=blue, position=(7, 3), locked=False
+  - key, color=purple, position=(15, 5)
+  - key, color=green, position=(16, 5)
+  - key, color=yellow, position=(16, 6)
+  - door, color=red, position=(15, 7), locked=False
+  - box, color=grey, position=(3, 8)
+  - box, color=yellow, position=(10, 8)
+  - key, color=green, position=(13, 10)
+  - door, color=blue, position=(7, 11), locked=False
+  - ball, color=yellow, position=(13, 12)
+  - door, color=yellow, position=(14, 12), locked=False
+  - door, color=green, position=(10, 14), locked=False
+  - box, color=red, position=(5, 15)
+  - door, color=purple, position=(7, 15), locked=False
+  - box, color=purple, position=(17, 15)
+  - ball, color=green, position=(20, 15)
+  - box, color=grey, position=(16, 16)
+  - box, color=yellow, position=(5, 17)
+  - box, color=purple, position=(8, 17)
+  - key, color=red, position=(15, 18)
+  - ball, color=purple, position=(19, 18)
+  - key, color=purple, position=(5, 19)
+  - door, color=red, position=(14, 19), locked=False
+  - key, color=yellow, position=(18, 20)
+- Mission: 'put the green ball next to a blue door and open the purple door on your right after you open a green door'","((1, 16), 2)","left, left, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, left, toggle, right, forward, forward, forward, right, forward, forward, forward, forward, left, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, pickup, left, forward, forward, forward, left, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, drop, left, forward, forward, left, forward, right, forward, forward, right, forward, forward, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done","((8, 15), 2)"
+7692,BabyAI-BossLevel-v0,193,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (19, 15)
+- Agent facing direction: south (toward (19, 16))
+- Objects in environment:
+  - box, color=blue, position=(4, 1)
+  - box, color=red, position=(5, 2)
+  - box, color=yellow, position=(10, 2)
+  - key, color=grey, position=(18, 2)
+  - door, color=purple, position=(7, 4), locked=False
+  - door, color=red, position=(14, 6), locked=False
+  - door, color=red, position=(4, 7), locked=False
+  - door, color=purple, position=(9, 7), locked=True
+  - key, color=red, position=(6, 8)
+  - ball, color=yellow, position=(12, 8)
+  - key, color=blue, position=(1, 9)
+  - box, color=red, position=(13, 9)
+  - box, color=green, position=(13, 10)
+  - box, color=purple, position=(15, 11)
+  - ball, color=purple, position=(15, 13)
+  - box, color=purple, position=(17, 13)
+  - door, color=blue, position=(3, 14), locked=False
+  - door, color=yellow, position=(15, 14), locked=False
+  - key, color=blue, position=(12, 16)
+  - door, color=red, position=(7, 18), locked=False
+  - door, color=yellow, position=(14, 18), locked=False
+  - ball, color=grey, position=(18, 18)
+  - ball, color=green, position=(9, 19)
+  - key, color=grey, position=(12, 19)
+  - box, color=purple, position=(12, 20)
+  - key, color=purple, position=(13, 20)
+  - key, color=purple, position=(16, 20)
+- Mission: 'put the purple ball next to a red box and pick up a purple box, then put the green box next to a yellow door on your right'","((19, 15), 1)","right, forward, forward, forward, forward, right, toggle, forward, pickup, right, right, forward, forward, forward, forward, right, toggle, forward, forward, forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, forward, forward, forward, drop, right, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, left, pickup, drop, left, forward, forward, right, forward, forward, right, forward, pickup, right, right, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, left, forward, forward, forward, forward, right, forward, forward, toggle, forward, forward, forward, right, forward, forward, toggle, forward, forward, forward, forward, left, forward, forward, forward, right, drop, left, pickup, left, forward, left, forward, forward, forward, right, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, drop","((12, 18), 0)"
+7683,BabyAI-BossLevel-v0,184,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 8)
+- Agent facing direction: south (toward (9, 9))
+- Objects in environment:
+  - box, color=yellow, position=(10, 1)
+  - box, color=grey, position=(19, 1)
+  - key, color=yellow, position=(4, 2)
+  - door, color=yellow, position=(14, 2), locked=False
+  - box, color=green, position=(2, 3)
+  - ball, color=purple, position=(4, 3)
+  - door, color=green, position=(7, 3), locked=False
+  - box, color=blue, position=(16, 3)
+  - ball, color=green, position=(2, 5)
+  - key, color=green, position=(10, 5)
+  - door, color=grey, position=(1, 7), locked=False
+  - box, color=purple, position=(2, 9)
+  - key, color=red, position=(12, 10)
+  - box, color=grey, position=(13, 10)
+  - key, color=blue, position=(2, 13)
+  - door, color=yellow, position=(7, 13), locked=False
+  - door, color=blue, position=(3, 14), locked=False
+  - door, color=red, position=(9, 14), locked=False
+  - door, color=green, position=(19, 14), locked=True
+  - box, color=green, position=(11, 15)
+  - ball, color=blue, position=(17, 15)
+  - box, color=grey, position=(1, 16)
+  - door, color=purple, position=(14, 16), locked=False
+  - ball, color=green, position=(18, 17)
+  - key, color=green, position=(2, 18)
+  - door, color=green, position=(7, 18), locked=False
+  - ball, color=purple, position=(16, 19)
+  - box, color=yellow, position=(5, 20)
+- Mission: 'pick up a green box and put the red key next to a yellow box'","((9, 8), 1)","forward, forward, forward, forward, forward, toggle, forward, forward, left, forward, pickup, drop, right, right, forward, right, forward, forward, forward, forward, forward, right, forward, forward, pickup, right, forward, forward, forward, right, forward, forward, left, forward, forward, forward, forward, forward, right, forward, toggle, forward, forward, forward, left, drop","((5, 18), 1)"
+7989,BabyAI-BossLevel-v0,490,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 13)
+- Agent facing direction: north (toward (9, 12))
+- Objects in environment:
+  - key, color=yellow, position=(2, 1)
+  - box, color=red, position=(18, 2)
+  - box, color=yellow, position=(19, 2)
+  - door, color=blue, position=(14, 3), locked=False
+  - box, color=grey, position=(1, 4)
+  - door, color=grey, position=(7, 4), locked=False
+  - ball, color=blue, position=(6, 5)
+  - box, color=red, position=(8, 5)
+  - key, color=purple, position=(18, 6)
+  - door, color=grey, position=(9, 7), locked=False
+  - door, color=purple, position=(16, 7), locked=False
+  - key, color=blue, position=(8, 8)
+  - box, color=red, position=(4, 9)
+  - door, color=yellow, position=(14, 9), locked=False
+  - box, color=yellow, position=(10, 10)
+  - key, color=blue, position=(8, 11)
+  - box, color=red, position=(13, 11)
+  - box, color=blue, position=(17, 11)
+  - door, color=green, position=(7, 12), locked=False
+  - key, color=red, position=(8, 12)
+  - box, color=green, position=(12, 12)
+  - door, color=blue, position=(6, 14), locked=False
+  - door, color=green, position=(12, 14), locked=False
+  - door, color=green, position=(16, 14), locked=False
+  - door, color=green, position=(14, 16), locked=False
+  - box, color=red, position=(4, 17)
+  - ball, color=grey, position=(5, 18)
+  - box, color=red, position=(1, 19)
+  - door, color=yellow, position=(7, 19), locked=False
+- Mission: 'open a door in front of you and go to a blue door'","((9, 13), 3)","forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, right, forward, forward, forward, forward","((13, 3), 0)"
+7693,BabyAI-BossLevel-v0,194,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (5, 10)
+- Agent facing direction: west (toward (4, 10))
+- Objects in environment:
+  - ball, color=purple, position=(5, 1)
+  - key, color=purple, position=(8, 2)
+  - key, color=purple, position=(16, 2)
+  - ball, color=blue, position=(1, 3)
+  - box, color=green, position=(6, 5)
+  - key, color=green, position=(6, 6)
+  - door, color=yellow, position=(7, 6), locked=True
+  - door, color=yellow, position=(6, 7), locked=False
+  - door, color=purple, position=(20, 7), locked=False
+  - box, color=blue, position=(1, 8)
+  - door, color=purple, position=(7, 9), locked=False
+  - key, color=yellow, position=(13, 9)
+  - box, color=grey, position=(2, 10)
+  - ball, color=green, position=(8, 10)
+  - door, color=red, position=(14, 10), locked=False
+  - key, color=green, position=(13, 11)
+  - ball, color=purple, position=(18, 11)
+  - key, color=blue, position=(4, 12)
+  - ball, color=purple, position=(5, 12)
+  - ball, color=grey, position=(3, 13)
+  - key, color=yellow, position=(19, 13)
+  - key, color=green, position=(20, 13)
+  - door, color=green, position=(2, 14), locked=False
+  - door, color=blue, position=(8, 14), locked=False
+  - door, color=blue, position=(17, 14), locked=False
+  - door, color=purple, position=(7, 16), locked=False
+  - box, color=red, position=(15, 17)
+  - ball, color=blue, position=(11, 18)
+- Mission: 'open a yellow door'","((5, 10), 2)","right, forward, forward, right, forward, left, toggle","((6, 8), 3)"
+7824,BabyAI-BossLevel-v0,325,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (4, 13)
+- Agent facing direction: east (toward (5, 13))
+- Objects in environment:
+  - door, color=red, position=(14, 1), locked=False
+  - door, color=yellow, position=(7, 2), locked=False
+  - box, color=purple, position=(17, 2)
+  - box, color=yellow, position=(1, 5)
+  - ball, color=grey, position=(9, 6)
+  - key, color=grey, position=(20, 6)
+  - door, color=red, position=(12, 7), locked=False
+  - door, color=red, position=(16, 7), locked=False
+  - key, color=red, position=(13, 8)
+  - box, color=grey, position=(15, 8)
+  - door, color=grey, position=(14, 9), locked=False
+  - box, color=yellow, position=(9, 10)
+  - key, color=green, position=(3, 12)
+  - box, color=grey, position=(3, 13)
+  - door, color=yellow, position=(1, 14), locked=False
+  - door, color=purple, position=(8, 14), locked=False
+  - door, color=yellow, position=(18, 14), locked=False
+  - ball, color=blue, position=(2, 15)
+  - box, color=green, position=(17, 15)
+  - box, color=purple, position=(20, 15)
+  - box, color=grey, position=(9, 16)
+  - box, color=red, position=(19, 16)
+  - door, color=yellow, position=(7, 17), locked=False
+  - ball, color=blue, position=(12, 18)
+  - door, color=green, position=(14, 18), locked=False
+  - box, color=grey, position=(19, 18)
+  - box, color=red, position=(2, 19)
+  - key, color=blue, position=(13, 19)
+- Mission: 'pick up a yellow box'","((4, 13), 0)","left, forward, forward, left, forward, forward, forward, left, forward, forward, toggle, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, toggle, forward, forward, left, forward, forward, toggle, forward, forward, forward, forward, forward, right, pickup","((8, 10), 0)"
+7725,BabyAI-BossLevel-v0,226,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (5, 15)
+- Agent facing direction: south (toward (5, 16))
+- Objects in environment:
+  - ball, color=purple, position=(15, 2)
+  - key, color=red, position=(11, 4)
+  - box, color=red, position=(13, 4)
+  - door, color=red, position=(7, 6), locked=False
+  - key, color=green, position=(11, 6)
+  - box, color=grey, position=(13, 6)
+  - door, color=red, position=(14, 6), locked=False
+  - ball, color=green, position=(15, 6)
+  - box, color=blue, position=(16, 6)
+  - door, color=blue, position=(5, 7), locked=False
+  - door, color=grey, position=(12, 7), locked=False
+  - ball, color=green, position=(2, 8)
+  - ball, color=red, position=(10, 8)
+  - key, color=red, position=(12, 8)
+  - ball, color=grey, position=(15, 10)
+  - key, color=purple, position=(9, 12)
+  - box, color=grey, position=(10, 12)
+  - door, color=grey, position=(14, 12), locked=True
+  - door, color=red, position=(7, 13), locked=False
+  - door, color=yellow, position=(6, 14), locked=False
+  - door, color=blue, position=(11, 14), locked=False
+  - key, color=grey, position=(2, 15)
+  - key, color=grey, position=(11, 15)
+  - door, color=purple, position=(14, 15), locked=False
+  - box, color=green, position=(10, 16)
+  - ball, color=grey, position=(11, 17)
+  - box, color=yellow, position=(12, 17)
+  - ball, color=grey, position=(17, 17)
+  - door, color=grey, position=(7, 19), locked=False
+- Mission: 'go to a red key after you open a door on your left and go to the yellow box'","((5, 15), 1)","left, forward, left, toggle, left, left, forward, forward, forward, forward, left, toggle, forward, forward, forward, forward, forward, forward, left, forward, right, forward, left, forward, forward, forward, left, forward, pickup, left, forward, left, forward, right, forward, forward, drop, right, right, forward, forward, forward, left, forward, forward, right, toggle, forward, forward, forward, forward, forward, forward, forward, right","((11, 8), 0)"
+7608,BabyAI-BossLevel-v0,109,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (5, 19)
+- Agent facing direction: east (toward (6, 19))
+- Objects in environment:
+  - door, color=red, position=(14, 2), locked=False
+  - door, color=purple, position=(7, 4), locked=False
+  - key, color=yellow, position=(18, 4)
+  - box, color=yellow, position=(19, 4)
+  - box, color=red, position=(4, 5)
+  - box, color=yellow, position=(19, 5)
+  - ball, color=yellow, position=(5, 6)
+  - key, color=purple, position=(6, 6)
+  - box, color=purple, position=(17, 6)
+  - door, color=yellow, position=(4, 7), locked=False
+  - door, color=yellow, position=(17, 7), locked=False
+  - box, color=red, position=(3, 8)
+  - ball, color=blue, position=(5, 9)
+  - box, color=blue, position=(6, 9)
+  - door, color=purple, position=(7, 12), locked=True
+  - box, color=red, position=(18, 12)
+  - ball, color=grey, position=(6, 13)
+  - door, color=blue, position=(2, 14), locked=False
+  - door, color=purple, position=(18, 14), locked=False
+  - door, color=blue, position=(7, 15), locked=False
+  - box, color=red, position=(8, 15)
+  - key, color=grey, position=(9, 15)
+  - ball, color=grey, position=(2, 17)
+  - key, color=purple, position=(15, 18)
+  - box, color=yellow, position=(19, 19)
+  - key, color=yellow, position=(9, 20)
+  - key, color=yellow, position=(13, 20)
+- Mission: 'pick up the blue ball'","((5, 19), 0)","left, forward, forward, forward, forward, left, forward, forward, forward, right, toggle, forward, forward, forward, forward, forward, forward, right, forward, forward, pickup","((4, 9), 0)"
+7961,BabyAI-BossLevel-v0,462,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (18, 9)
+- Agent facing direction: west (toward (17, 9))
+- Objects in environment:
+  - box, color=blue, position=(9, 1)
+  - door, color=red, position=(14, 1), locked=False
+  - box, color=grey, position=(19, 1)
+  - box, color=green, position=(20, 1)
+  - key, color=red, position=(5, 2)
+  - key, color=green, position=(8, 2)
+  - ball, color=grey, position=(15, 2)
+  - key, color=grey, position=(17, 3)
+  - door, color=red, position=(7, 4), locked=False
+  - ball, color=grey, position=(8, 4)
+  - box, color=blue, position=(9, 4)
+  - box, color=purple, position=(6, 5)
+  - key, color=blue, position=(6, 6)
+  - box, color=blue, position=(15, 6)
+  - door, color=yellow, position=(6, 7), locked=False
+  - door, color=yellow, position=(10, 7), locked=False
+  - door, color=blue, position=(15, 7), locked=False
+  - door, color=green, position=(7, 10), locked=False
+  - ball, color=purple, position=(9, 10)
+  - key, color=grey, position=(13, 11)
+  - box, color=yellow, position=(12, 12)
+  - key, color=grey, position=(15, 12)
+  - ball, color=purple, position=(13, 13)
+  - door, color=red, position=(14, 13), locked=False
+  - door, color=purple, position=(4, 14), locked=False
+  - door, color=red, position=(9, 14), locked=False
+  - door, color=green, position=(15, 14), locked=False
+  - door, color=grey, position=(7, 17), locked=False
+  - box, color=purple, position=(18, 17)
+- Mission: 'put a ball next to the blue door'","((18, 9), 2)","forward, forward, left, forward, forward, forward, forward, right, forward, toggle, forward, pickup, right, right, forward, forward, left, forward, forward, forward, forward, forward, left, drop","((16, 8), 2)"
+7655,BabyAI-BossLevel-v0,156,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (12, 15)
+- Agent facing direction: west (toward (11, 15))
+- Objects in environment:
+  - door, color=grey, position=(14, 1), locked=False
+  - key, color=red, position=(1, 2)
+  - key, color=red, position=(3, 2)
+  - box, color=green, position=(5, 2)
+  - key, color=blue, position=(18, 3)
+  - key, color=red, position=(2, 4)
+  - key, color=green, position=(5, 5)
+  - key, color=red, position=(13, 5)
+  - box, color=red, position=(15, 5)
+  - key, color=red, position=(19, 5)
+  - door, color=blue, position=(7, 6), locked=False
+  - door, color=yellow, position=(19, 7), locked=False
+  - door, color=blue, position=(7, 8), locked=False
+  - ball, color=blue, position=(9, 8)
+  - ball, color=green, position=(12, 8)
+  - box, color=grey, position=(11, 9)
+  - ball, color=green, position=(6, 10)
+  - box, color=green, position=(2, 12)
+  - box, color=red, position=(9, 12)
+  - key, color=purple, position=(10, 12)
+  - door, color=grey, position=(1, 14), locked=False
+  - door, color=green, position=(10, 14), locked=False
+  - door, color=green, position=(16, 14), locked=False
+  - key, color=grey, position=(16, 17)
+  - box, color=purple, position=(5, 19)
+  - door, color=purple, position=(14, 19), locked=False
+- Mission: 'put the blue ball next to the purple door'","((12, 15), 2)","forward, forward, right, toggle, forward, forward, left, forward, forward, right, forward, forward, forward, forward, forward, right, pickup, right, forward, forward, forward, forward, forward, left, forward, forward, right, forward, forward, forward, forward, forward, forward, left, forward, forward, drop","((12, 19), 0)"
+7671,BabyAI-BossLevel-v0,172,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (13, 3)
+- Agent facing direction: west (toward (12, 3))
+- Objects in environment:
+  - key, color=grey, position=(4, 1)
+  - box, color=green, position=(19, 1)
+  - door, color=yellow, position=(7, 3), locked=False
+  - box, color=blue, position=(3, 5)
+  - key, color=grey, position=(9, 5)
+  - key, color=purple, position=(6, 6)
+  - key, color=blue, position=(18, 6)
+  - box, color=purple, position=(20, 6)
+  - door, color=grey, position=(13, 7), locked=False
+  - door, color=red, position=(15, 7), locked=False
+  - door, color=green, position=(14, 9), locked=False
+  - key, color=purple, position=(17, 9)
+  - key, color=grey, position=(4, 10)
+  - ball, color=red, position=(10, 12)
+  - ball, color=grey, position=(15, 12)
+  - door, color=blue, position=(1, 14), locked=True
+  - door, color=green, position=(9, 14), locked=False
+  - door, color=purple, position=(17, 14), locked=False
+  - door, color=red, position=(7, 15), locked=False
+  - key, color=green, position=(9, 16)
+  - box, color=blue, position=(10, 17)
+  - box, color=red, position=(13, 17)
+  - key, color=blue, position=(20, 17)
+  - key, color=red, position=(12, 18)
+  - key, color=red, position=(12, 19)
+  - box, color=purple, position=(8, 20)
+  - ball, color=green, position=(20, 20)
+- Mission: 'open the yellow door in front of you and put a key next to a box, then open a red door'","((13, 3), 2)","forward, forward, forward, forward, forward, toggle, left, forward, forward, left, pickup, left, forward, forward, left, forward, forward, forward, forward, forward, left, drop, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, left, toggle, forward, forward, left, forward, toggle","((15, 8), 3)"
+7731,BabyAI-BossLevel-v0,232,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (15, 15)
+- Agent facing direction: west (toward (14, 15))
+- Objects in environment:
+  - door, color=blue, position=(7, 4), locked=False
+  - key, color=yellow, position=(10, 4)
+  - box, color=green, position=(12, 4)
+  - key, color=purple, position=(2, 6)
+  - door, color=yellow, position=(14, 6), locked=False
+  - door, color=grey, position=(4, 7), locked=False
+  - door, color=blue, position=(18, 7), locked=False
+  - key, color=grey, position=(2, 9)
+  - door, color=purple, position=(14, 9), locked=True
+  - key, color=red, position=(20, 9)
+  - box, color=red, position=(3, 10)
+  - box, color=yellow, position=(15, 10)
+  - box, color=red, position=(17, 10)
+  - ball, color=grey, position=(5, 12)
+  - box, color=yellow, position=(8, 12)
+  - key, color=red, position=(19, 12)
+  - key, color=purple, position=(10, 13)
+  - door, color=purple, position=(6, 14), locked=False
+  - ball, color=purple, position=(5, 15)
+  - ball, color=purple, position=(1, 16)
+  - door, color=red, position=(7, 16), locked=False
+  - door, color=blue, position=(14, 16), locked=False
+  - key, color=red, position=(9, 17)
+  - ball, color=red, position=(15, 18)
+  - key, color=red, position=(9, 19)
+  - ball, color=green, position=(19, 19)
+  - box, color=green, position=(19, 20)
+- Mission: 'put a ball next to a blue door and put the red ball next to a blue door'","((15, 15), 2)","left, forward, forward, pickup, left, left, drop","((15, 17), 3)"
+7641,BabyAI-BossLevel-v0,142,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 5)
+- Agent facing direction: east (toward (10, 5))
+- Objects in environment:
+  - door, color=grey, position=(7, 1), locked=True
+  - box, color=grey, position=(8, 2)
+  - box, color=purple, position=(10, 2)
+  - key, color=grey, position=(12, 3)
+  - key, color=blue, position=(10, 4)
+  - door, color=green, position=(14, 4), locked=False
+  - key, color=red, position=(15, 4)
+  - box, color=yellow, position=(8, 5)
+  - door, color=yellow, position=(8, 7), locked=False
+  - ball, color=blue, position=(4, 10)
+  - key, color=grey, position=(4, 11)
+  - door, color=grey, position=(7, 11), locked=False
+  - key, color=red, position=(10, 12)
+  - door, color=green, position=(4, 14), locked=False
+  - door, color=yellow, position=(19, 14), locked=False
+  - box, color=yellow, position=(11, 15)
+  - key, color=grey, position=(13, 15)
+  - ball, color=green, position=(3, 16)
+  - ball, color=purple, position=(8, 16)
+  - box, color=blue, position=(20, 16)
+  - key, color=yellow, position=(4, 17)
+  - door, color=green, position=(7, 17), locked=False
+  - box, color=green, position=(9, 17)
+  - key, color=grey, position=(18, 17)
+  - ball, color=blue, position=(12, 18)
+  - box, color=purple, position=(11, 20)
+  - door, color=green, position=(14, 20), locked=False
+- Mission: 'put a key next to a box behind you and go to the grey box on your left, then open a door and go to a blue ball'","((9, 5), 0)","forward, left, pickup, left, drop, right, forward, forward, left, forward, forward, right, right, forward, forward, forward, pickup, left, forward, forward, left, forward, forward, forward, toggle, left, left, forward, right, forward, forward, forward, left, forward, right, forward, forward, right, forward, forward, left, toggle, forward, forward, forward, forward, forward, right, toggle, forward, forward, forward, right, forward, left","((5, 10), 2)"
+7854,BabyAI-BossLevel-v0,355,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (15, 12)
+- Agent facing direction: south (toward (15, 13))
+- Objects in environment:
+  - box, color=blue, position=(10, 1)
+  - door, color=yellow, position=(14, 1), locked=False
+  - ball, color=yellow, position=(8, 3)
+  - box, color=grey, position=(9, 3)
+  - key, color=grey, position=(17, 3)
+  - box, color=grey, position=(18, 4)
+  - box, color=yellow, position=(8, 6)
+  - key, color=grey, position=(19, 6)
+  - door, color=red, position=(2, 7), locked=True
+  - door, color=red, position=(19, 7), locked=False
+  - key, color=purple, position=(11, 8)
+  - key, color=red, position=(18, 9)
+  - door, color=green, position=(14, 10), locked=False
+  - door, color=purple, position=(7, 12), locked=False
+  - box, color=purple, position=(10, 13)
+  - door, color=red, position=(3, 14), locked=False
+  - door, color=purple, position=(16, 14), locked=False
+  - ball, color=red, position=(5, 15)
+  - key, color=grey, position=(6, 15)
+  - ball, color=grey, position=(8, 15)
+  - door, color=grey, position=(14, 15), locked=False
+  - box, color=purple, position=(5, 16)
+  - box, color=grey, position=(8, 17)
+  - door, color=yellow, position=(7, 18), locked=False
+  - key, color=purple, position=(10, 18)
+  - ball, color=green, position=(4, 19)
+  - ball, color=red, position=(6, 19)
+  - key, color=green, position=(17, 20)
+- Mission: 'pick up a red ball and pick up a red ball'","((15, 12), 1)","forward, left, forward, right, toggle, forward, forward, right, forward, toggle, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, right, forward, toggle, forward, forward, left, pickup","((6, 18), 1)"
+7876,BabyAI-BossLevel-v0,377,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (17, 19)
+- Agent facing direction: north (toward (17, 18))
+- Objects in environment:
+  - key, color=yellow, position=(6, 1)
+  - door, color=green, position=(14, 1), locked=False
+  - box, color=purple, position=(6, 2)
+  - key, color=green, position=(13, 2)
+  - key, color=yellow, position=(12, 3)
+  - door, color=blue, position=(7, 5), locked=False
+  - door, color=yellow, position=(2, 7), locked=True
+  - door, color=red, position=(10, 7), locked=False
+  - door, color=yellow, position=(16, 7), locked=False
+  - ball, color=purple, position=(3, 8)
+  - ball, color=blue, position=(16, 8)
+  - ball, color=green, position=(11, 9)
+  - door, color=yellow, position=(14, 9), locked=False
+  - key, color=purple, position=(4, 11)
+  - box, color=green, position=(18, 11)
+  - ball, color=blue, position=(4, 13)
+  - key, color=purple, position=(6, 13)
+  - box, color=red, position=(19, 13)
+  - door, color=grey, position=(11, 14), locked=False
+  - door, color=blue, position=(16, 14), locked=False
+  - box, color=red, position=(9, 15)
+  - key, color=blue, position=(17, 15)
+  - ball, color=purple, position=(20, 16)
+  - door, color=purple, position=(7, 18), locked=False
+  - box, color=yellow, position=(9, 18)
+  - door, color=yellow, position=(14, 18), locked=False
+  - key, color=red, position=(4, 19)
+  - ball, color=green, position=(9, 19)
+  - key, color=yellow, position=(10, 19)
+- Mission: 'go to a purple key and put the green key next to a ball'","((17, 19), 3)","forward, left, forward, forward, toggle, forward, forward, forward, forward, forward, left, pickup, left, forward, left, forward, forward, forward, toggle, forward, forward, forward, forward, forward, left, forward, right, forward, forward, toggle, forward, forward, forward, left, forward, forward, toggle, forward, forward, forward, forward, forward, forward, left, forward, toggle, forward, forward, forward, forward, forward, left, forward, left, forward, forward, left, forward, right, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, left, left, forward, drop, right, right, forward, pickup, left, left, forward, right, forward, forward, forward, left, forward, forward, forward, forward, drop","((10, 8), 1)"
+7831,BabyAI-BossLevel-v0,332,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (10, 16)
+- Agent facing direction: west (toward (9, 16))
+- Objects in environment:
+  - key, color=red, position=(19, 1)
+  - ball, color=yellow, position=(19, 2)
+  - key, color=green, position=(1, 3)
+  - door, color=grey, position=(7, 3), locked=False
+  - key, color=blue, position=(11, 3)
+  - ball, color=green, position=(20, 3)
+  - ball, color=red, position=(5, 4)
+  - box, color=grey, position=(13, 4)
+  - ball, color=grey, position=(19, 4)
+  - ball, color=red, position=(8, 5)
+  - door, color=yellow, position=(1, 7), locked=False
+  - door, color=grey, position=(12, 7), locked=False
+  - door, color=red, position=(15, 7), locked=False
+  - ball, color=blue, position=(9, 8)
+  - key, color=purple, position=(19, 8)
+  - door, color=red, position=(7, 9), locked=False
+  - key, color=yellow, position=(13, 10)
+  - ball, color=blue, position=(15, 10)
+  - door, color=purple, position=(14, 11), locked=False
+  - ball, color=blue, position=(1, 12)
+  - key, color=purple, position=(3, 12)
+  - door, color=purple, position=(12, 14), locked=False
+  - door, color=yellow, position=(16, 14), locked=False
+  - door, color=yellow, position=(7, 16), locked=False
+  - ball, color=red, position=(8, 17)
+  - box, color=red, position=(11, 17)
+  - key, color=yellow, position=(17, 18)
+- Mission: 'pick up the yellow ball and pick up the blue key, then go to the grey ball'","((10, 16), 2)","right, forward, right, forward, forward, left, toggle, forward, forward, forward, forward, right, forward, toggle, forward, forward, forward, left, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, pickup, drop, right, forward, forward, forward, forward, right, forward, forward, forward, left, forward, forward, forward, left, forward, right, forward, forward, right, forward, forward, forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, left, pickup, drop, left, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, left, forward, forward, forward, left, forward, right, forward, forward, forward, forward, right, forward, forward, forward","((18, 4), 0)"
+7807,BabyAI-BossLevel-v0,308,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (17, 3)
+- Agent facing direction: west (toward (16, 3))
+- Objects in environment:
+  - box, color=green, position=(5, 1)
+  - box, color=purple, position=(20, 1)
+  - box, color=grey, position=(13, 2)
+  - box, color=purple, position=(9, 3)
+  - ball, color=green, position=(13, 3)
+  - key, color=purple, position=(3, 4)
+  - door, color=red, position=(7, 4), locked=False
+  - door, color=red, position=(14, 5), locked=False
+  - door, color=yellow, position=(15, 7), locked=False
+  - key, color=blue, position=(13, 8)
+  - key, color=grey, position=(12, 9)
+  - key, color=blue, position=(5, 10)
+  - key, color=blue, position=(8, 10)
+  - ball, color=purple, position=(15, 10)
+  - box, color=purple, position=(8, 11)
+  - door, color=grey, position=(14, 11), locked=False
+  - key, color=green, position=(19, 12)
+  - door, color=red, position=(7, 13), locked=False
+  - door, color=yellow, position=(2, 14), locked=False
+  - door, color=grey, position=(10, 14), locked=False
+  - door, color=grey, position=(7, 15), locked=False
+  - door, color=red, position=(14, 15), locked=False
+  - key, color=blue, position=(6, 16)
+  - key, color=green, position=(19, 17)
+  - box, color=red, position=(2, 18)
+  - key, color=red, position=(5, 18)
+  - ball, color=purple, position=(8, 19)
+- Mission: 'put the purple key next to a purple ball, then open a red door and pick up the green box'","((17, 3), 2)","forward, forward, left, forward, forward, right, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, forward, forward, pickup, right, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, left, forward, forward, right, forward, toggle, forward, forward, drop, left, left, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, right, forward, left, forward, forward, forward, right, forward, forward, pickup, drop, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done","((5, 2), 3)"
+7676,BabyAI-BossLevel-v0,177,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (2, 11)
+- Agent facing direction: west (toward (1, 11))
+- Objects in environment:
+  - ball, color=grey, position=(5, 1)
+  - key, color=red, position=(3, 2)
+  - key, color=yellow, position=(5, 2)
+  - ball, color=blue, position=(20, 2)
+  - door, color=green, position=(14, 3), locked=False
+  - ball, color=red, position=(17, 4)
+  - box, color=purple, position=(1, 5)
+  - door, color=purple, position=(7, 5), locked=False
+  - key, color=red, position=(16, 6)
+  - door, color=green, position=(9, 7), locked=False
+  - door, color=grey, position=(16, 7), locked=False
+  - ball, color=red, position=(13, 9)
+  - ball, color=yellow, position=(1, 10)
+  - key, color=green, position=(2, 10)
+  - door, color=blue, position=(7, 11), locked=False
+  - door, color=purple, position=(14, 11), locked=False
+  - box, color=purple, position=(6, 12)
+  - key, color=red, position=(17, 12)
+  - door, color=blue, position=(1, 14), locked=False
+  - door, color=grey, position=(19, 14), locked=False
+  - box, color=green, position=(9, 16)
+  - door, color=blue, position=(14, 16), locked=False
+  - key, color=yellow, position=(16, 16)
+  - box, color=blue, position=(20, 19)
+  - ball, color=red, position=(3, 20)
+  - key, color=purple, position=(5, 20)
+  - box, color=grey, position=(20, 20)
+- Mission: 'open a door'","((2, 11), 2)","forward, left, forward, forward, toggle","((1, 13), 1)"
+7614,BabyAI-BossLevel-v0,115,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (4, 15)
+- Agent facing direction: west (toward (3, 15))
+- Objects in environment:
+  - ball, color=grey, position=(3, 2)
+  - door, color=green, position=(14, 2), locked=False
+  - key, color=yellow, position=(12, 3)
+  - key, color=yellow, position=(17, 3)
+  - box, color=grey, position=(13, 4)
+  - box, color=green, position=(18, 4)
+  - box, color=grey, position=(2, 6)
+  - box, color=purple, position=(16, 6)
+  - door, color=blue, position=(5, 7), locked=False
+  - door, color=grey, position=(16, 7), locked=False
+  - box, color=grey, position=(6, 8)
+  - key, color=grey, position=(15, 8)
+  - ball, color=grey, position=(5, 11)
+  - door, color=yellow, position=(7, 11), locked=False
+  - door, color=blue, position=(14, 12), locked=False
+  - key, color=grey, position=(8, 13)
+  - door, color=grey, position=(3, 14), locked=False
+  - door, color=blue, position=(8, 14), locked=False
+  - door, color=green, position=(15, 14), locked=False
+  - box, color=blue, position=(5, 15)
+  - door, color=green, position=(7, 15), locked=False
+  - door, color=green, position=(14, 15), locked=False
+  - ball, color=green, position=(9, 16)
+  - key, color=purple, position=(10, 16)
+  - ball, color=yellow, position=(4, 17)
+  - box, color=red, position=(1, 19)
+  - key, color=yellow, position=(5, 19)
+  - box, color=purple, position=(4, 20)
+- Mission: 'go to the yellow key on your left and go to the yellow door'","((4, 15), 2)","left, forward, left, forward, right, forward, forward, left, forward, left, forward, forward, forward, right, toggle, forward, forward, left, toggle, forward, pickup, right, right, forward, forward, forward, drop, left, left, forward, forward, forward, forward, forward, forward, left","((8, 11), 2)"
+7991,BabyAI-BossLevel-v0,492,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (6, 18)
+- Agent facing direction: north (toward (6, 17))
+- Objects in environment:
+  - ball, color=green, position=(10, 2)
+  - ball, color=purple, position=(15, 5)
+  - door, color=yellow, position=(7, 6), locked=False
+  - door, color=green, position=(12, 7), locked=False
+  - door, color=yellow, position=(17, 7), locked=False
+  - key, color=yellow, position=(18, 8)
+  - box, color=green, position=(17, 9)
+  - ball, color=purple, position=(19, 9)
+  - ball, color=red, position=(17, 10)
+  - door, color=grey, position=(7, 11), locked=False
+  - key, color=purple, position=(1, 13)
+  - box, color=purple, position=(8, 13)
+  - door, color=grey, position=(10, 14), locked=False
+  - door, color=green, position=(20, 14), locked=False
+  - key, color=blue, position=(16, 15)
+  - key, color=green, position=(4, 16)
+  - box, color=grey, position=(10, 16)
+  - ball, color=blue, position=(18, 16)
+  - door, color=purple, position=(7, 18), locked=False
+  - ball, color=grey, position=(12, 18)
+  - key, color=purple, position=(19, 18)
+  - box, color=grey, position=(11, 19)
+  - key, color=blue, position=(13, 19)
+  - box, color=purple, position=(16, 19)
+  - key, color=blue, position=(3, 20)
+  - door, color=blue, position=(14, 20), locked=False
+- Mission: 'put a purple key next to a door'","((6, 18), 3)","right, toggle, forward, forward, forward, forward, right, forward, forward, left, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, left, forward, pickup, left, forward, forward, left, forward, right, forward, drop","((16, 20), 2)"
+7948,BabyAI-BossLevel-v0,449,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (8, 20)
+- Agent facing direction: south (toward (8, 21))
+- Objects in environment:
+  - ball, color=green, position=(3, 1)
+  - box, color=green, position=(5, 2)
+  - box, color=yellow, position=(6, 2)
+  - door, color=red, position=(14, 2), locked=True
+  - box, color=red, position=(1, 3)
+  - key, color=purple, position=(4, 3)
+  - box, color=red, position=(1, 4)
+  - box, color=yellow, position=(8, 4)
+  - door, color=green, position=(6, 7), locked=False
+  - door, color=red, position=(9, 7), locked=False
+  - door, color=red, position=(14, 8), locked=False
+  - ball, color=green, position=(20, 8)
+  - key, color=grey, position=(4, 9)
+  - ball, color=purple, position=(6, 10)
+  - box, color=purple, position=(4, 12)
+  - key, color=grey, position=(12, 12)
+  - key, color=red, position=(3, 13)
+  - door, color=green, position=(7, 13), locked=False
+  - door, color=blue, position=(5, 14), locked=False
+  - door, color=grey, position=(9, 14), locked=False
+  - door, color=red, position=(19, 14), locked=False
+  - box, color=red, position=(15, 15)
+  - box, color=red, position=(6, 17)
+  - door, color=yellow, position=(14, 17), locked=False
+  - ball, color=red, position=(15, 17)
+  - ball, color=green, position=(1, 18)
+  - box, color=yellow, position=(8, 18)
+  - key, color=yellow, position=(6, 20)
+- Mission: 'pick up a red box after you open the blue door'","((8, 20), 1)","left, forward, left, forward, forward, forward, forward, forward, toggle, forward, forward, left, forward, toggle, forward, forward, forward, left, toggle, forward, forward, forward, forward, left, pickup","((5, 17), 0)"
+7599,BabyAI-BossLevel-v0,100,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (15, 19)
+- Agent facing direction: west (toward (14, 19))
+- Objects in environment:
+  - door, color=purple, position=(14, 1), locked=False
+  - key, color=green, position=(12, 2)
+  - box, color=red, position=(16, 2)
+  - key, color=grey, position=(5, 3)
+  - ball, color=yellow, position=(15, 3)
+  - ball, color=yellow, position=(6, 4)
+  - door, color=yellow, position=(7, 5), locked=False
+  - door, color=purple, position=(11, 7), locked=False
+  - door, color=yellow, position=(15, 7), locked=False
+  - box, color=purple, position=(9, 8)
+  - door, color=blue, position=(14, 8), locked=False
+  - box, color=red, position=(2, 9)
+  - door, color=purple, position=(7, 9), locked=False
+  - ball, color=yellow, position=(2, 11)
+  - key, color=purple, position=(19, 11)
+  - box, color=blue, position=(19, 12)
+  - key, color=yellow, position=(12, 13)
+  - door, color=grey, position=(3, 14), locked=False
+  - door, color=red, position=(11, 14), locked=False
+  - box, color=red, position=(1, 16)
+  - ball, color=green, position=(12, 16)
+  - key, color=green, position=(8, 18)
+  - box, color=blue, position=(13, 18)
+  - door, color=grey, position=(14, 18), locked=False
+  - key, color=green, position=(11, 19)
+  - box, color=grey, position=(16, 19)
+  - door, color=green, position=(7, 20), locked=False
+  - key, color=grey, position=(12, 20)
+- Mission: 'open the green door and pick up the grey box'","((15, 19), 2)","right, forward, left, toggle, forward, pickup, right, right, forward, drop, right, right, forward, forward, forward, forward, forward, forward, left, forward, forward, right, forward, toggle, right, forward, right, forward, forward, left, forward, right, forward, forward, forward, forward, forward, right, forward, left, pickup","((15, 19), 0)"
+7996,BabyAI-BossLevel-v0,497,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (16, 5)
+- Agent facing direction: north (toward (16, 4))
+- Objects in environment:
+  - key, color=purple, position=(12, 2)
+  - ball, color=grey, position=(5, 3)
+  - ball, color=green, position=(9, 3)
+  - key, color=purple, position=(3, 4)
+  - box, color=yellow, position=(13, 4)
+  - box, color=blue, position=(3, 5)
+  - box, color=yellow, position=(20, 5)
+  - key, color=grey, position=(3, 6)
+  - key, color=red, position=(4, 6)
+  - door, color=green, position=(3, 7), locked=False
+  - door, color=green, position=(11, 7), locked=True
+  - door, color=purple, position=(20, 7), locked=False
+  - key, color=green, position=(4, 9)
+  - ball, color=red, position=(9, 10)
+  - key, color=grey, position=(10, 10)
+  - key, color=purple, position=(5, 11)
+  - door, color=red, position=(14, 11), locked=False
+  - box, color=red, position=(18, 11)
+  - door, color=blue, position=(7, 12), locked=False
+  - ball, color=purple, position=(2, 13)
+  - door, color=yellow, position=(5, 14), locked=False
+  - door, color=grey, position=(13, 14), locked=False
+  - door, color=purple, position=(19, 14), locked=False
+  - key, color=yellow, position=(5, 15)
+  - door, color=red, position=(7, 15), locked=False
+  - key, color=yellow, position=(16, 16)
+  - key, color=blue, position=(3, 17)
+  - door, color=grey, position=(14, 18), locked=False
+  - ball, color=yellow, position=(19, 19)
+- Mission: 'pick up the red key and put a ball next to a yellow box'","((16, 5), 3)","right, forward, forward, forward, right, forward, left, forward, right, toggle, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, toggle, forward, pickup, right, right, forward, drop, right, right, forward, forward, right, pickup, drop, left, left, forward, right, forward, forward, forward, right, forward, forward, pickup, right, right, forward, forward, left, forward, forward, forward, left, forward, right, forward, forward, left, forward, forward, forward, right, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, left, drop, left, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, pickup, right, forward, forward, right, forward, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, left, left, left, drop, right, right, pickup, right, forward, forward, forward, forward, right, drop","((11, 4), 0)"
+7713,BabyAI-BossLevel-v0,214,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (16, 13)
+- Agent facing direction: north (toward (16, 12))
+- Objects in environment:
+  - door, color=green, position=(7, 1), locked=False
+  - box, color=purple, position=(17, 2)
+  - key, color=green, position=(18, 2)
+  - ball, color=yellow, position=(3, 3)
+  - door, color=grey, position=(14, 3), locked=False
+  - door, color=yellow, position=(15, 7), locked=False
+  - door, color=blue, position=(7, 8), locked=False
+  - ball, color=blue, position=(16, 8)
+  - key, color=purple, position=(9, 9)
+  - key, color=red, position=(3, 10)
+  - key, color=blue, position=(5, 10)
+  - ball, color=yellow, position=(6, 11)
+  - key, color=green, position=(15, 12)
+  - box, color=grey, position=(1, 13)
+  - door, color=purple, position=(14, 13), locked=False
+  - door, color=grey, position=(3, 14), locked=False
+  - door, color=blue, position=(9, 14), locked=False
+  - key, color=green, position=(17, 15)
+  - key, color=blue, position=(1, 16)
+  - ball, color=red, position=(10, 16)
+  - key, color=red, position=(16, 16)
+  - box, color=red, position=(9, 17)
+  - box, color=grey, position=(4, 18)
+  - key, color=green, position=(13, 18)
+  - door, color=yellow, position=(7, 19), locked=False
+  - door, color=grey, position=(14, 19), locked=False
+  - box, color=blue, position=(3, 20)
+- Mission: 'go to a yellow ball, then open a yellow door and pick up the green key in front of you'","((16, 13), 3)","left, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, left, toggle, forward, forward, left, forward, forward, right, right, forward, forward, right, forward, forward, right, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, right, forward, left, forward, forward, forward, right, toggle, right, forward, forward, forward, forward, right, forward, left, forward, forward, right, forward, forward, forward, forward, forward, forward, left, pickup","((15, 13), 3)"
+7921,BabyAI-BossLevel-v0,422,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (19, 19)
+- Agent facing direction: east (toward (20, 19))
+- Objects in environment:
+  - box, color=red, position=(10, 1)
+  - box, color=blue, position=(6, 2)
+  - key, color=purple, position=(11, 2)
+  - door, color=green, position=(14, 3), locked=False
+  - key, color=blue, position=(11, 4)
+  - key, color=blue, position=(20, 4)
+  - key, color=blue, position=(2, 5)
+  - door, color=yellow, position=(7, 5), locked=False
+  - box, color=yellow, position=(18, 5)
+  - ball, color=red, position=(6, 6)
+  - key, color=red, position=(10, 6)
+  - door, color=grey, position=(1, 7), locked=False
+  - door, color=grey, position=(10, 7), locked=False
+  - door, color=red, position=(16, 7), locked=False
+  - box, color=green, position=(8, 9)
+  - box, color=purple, position=(11, 9)
+  - box, color=green, position=(17, 9)
+  - box, color=green, position=(10, 10)
+  - box, color=purple, position=(13, 10)
+  - door, color=green, position=(14, 10), locked=False
+  - box, color=red, position=(3, 11)
+  - door, color=red, position=(7, 12), locked=False
+  - door, color=yellow, position=(5, 14), locked=False
+  - door, color=blue, position=(19, 14), locked=False
+  - door, color=purple, position=(7, 15), locked=False
+  - ball, color=yellow, position=(16, 15)
+  - ball, color=green, position=(20, 15)
+  - ball, color=grey, position=(11, 18)
+- Mission: 'put a key next to the door on your left'","((19, 19), 0)","left, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, forward, pickup, right, right, forward, drop, right, right, forward, forward, forward, right, forward, forward, left, forward, forward, right, toggle, forward, pickup, right, right, forward, left, forward, forward, forward, right, forward, forward, left, forward, forward, right, forward, forward, forward, left, forward, forward, forward, drop","((18, 13), 0)"
+7979,BabyAI-BossLevel-v0,480,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (20, 11)
+- Agent facing direction: west (toward (19, 11))
+- Objects in environment:
+  - ball, color=grey, position=(8, 1)
+  - key, color=green, position=(13, 1)
+  - ball, color=blue, position=(8, 2)
+  - key, color=yellow, position=(19, 2)
+  - key, color=grey, position=(16, 5)
+  - ball, color=red, position=(8, 6)
+  - key, color=grey, position=(10, 6)
+  - door, color=yellow, position=(5, 7), locked=False
+  - door, color=yellow, position=(11, 7), locked=False
+  - door, color=red, position=(18, 7), locked=False
+  - key, color=red, position=(10, 9)
+  - ball, color=grey, position=(15, 9)
+  - ball, color=red, position=(19, 9)
+  - door, color=red, position=(7, 10), locked=False
+  - door, color=green, position=(14, 13), locked=False
+  - door, color=blue, position=(5, 14), locked=False
+  - door, color=green, position=(13, 14), locked=False
+  - door, color=yellow, position=(19, 14), locked=True
+  - door, color=yellow, position=(7, 15), locked=False
+  - box, color=yellow, position=(11, 16)
+  - ball, color=grey, position=(17, 16)
+  - key, color=purple, position=(3, 17)
+  - box, color=yellow, position=(10, 17)
+  - box, color=blue, position=(1, 18)
+  - ball, color=grey, position=(8, 18)
+  - box, color=grey, position=(15, 19)
+  - key, color=yellow, position=(2, 20)
+  - box, color=green, position=(10, 20)
+- Mission: 'open a yellow door after you pick up a box and pick up the purple key'","((20, 11), 2)","forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, right, pickup, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, right, drop, left, pickup, drop, right, right, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, left, toggle, forward, forward, forward, left, forward, forward, forward, toggle, forward, forward, forward, forward, right, forward, pickup, drop, right, forward, forward, right, forward, forward, toggle","((6, 15), 0)"
+7703,BabyAI-BossLevel-v0,204,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 18)
+- Agent facing direction: south (toward (9, 19))
+- Objects in environment:
+  - box, color=purple, position=(9, 1)
+  - box, color=blue, position=(17, 1)
+  - key, color=yellow, position=(20, 1)
+  - ball, color=purple, position=(10, 2)
+  - box, color=green, position=(8, 3)
+  - ball, color=green, position=(9, 3)
+  - key, color=yellow, position=(11, 4)
+  - door, color=red, position=(7, 5), locked=False
+  - ball, color=yellow, position=(5, 6)
+  - door, color=green, position=(14, 6), locked=False
+  - door, color=purple, position=(4, 7), locked=False
+  - door, color=green, position=(12, 7), locked=False
+  - door, color=yellow, position=(16, 7), locked=True
+  - key, color=yellow, position=(16, 8)
+  - key, color=yellow, position=(13, 9)
+  - box, color=yellow, position=(17, 9)
+  - box, color=red, position=(6, 11)
+  - door, color=purple, position=(7, 11), locked=False
+  - box, color=grey, position=(19, 11)
+  - key, color=yellow, position=(19, 12)
+  - key, color=yellow, position=(8, 13)
+  - door, color=yellow, position=(4, 14), locked=False
+  - door, color=yellow, position=(10, 14), locked=False
+  - door, color=grey, position=(14, 16), locked=False
+  - box, color=purple, position=(16, 17)
+  - box, color=yellow, position=(1, 18)
+  - door, color=purple, position=(7, 18), locked=False
+  - box, color=green, position=(19, 19)
+  - key, color=blue, position=(16, 20)
+- Mission: 'go to a yellow box and put the purple ball next to the blue box'","((9, 18), 1)","right, forward, toggle, forward, forward, forward, forward, forward, forward, right, right, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, left, toggle, forward, forward, forward, forward, forward, forward, left, forward, pickup, left, forward, left, forward, forward, right, forward, forward, forward, left, toggle, forward, forward, forward, forward, left, forward, forward, forward, drop","((17, 3), 3)"
+7995,BabyAI-BossLevel-v0,496,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (6, 9)
+- Agent facing direction: north (toward (6, 8))
+- Objects in environment:
+  - ball, color=purple, position=(1, 2)
+  - door, color=yellow, position=(7, 2), locked=False
+  - box, color=blue, position=(5, 4)
+  - ball, color=red, position=(18, 4)
+  - door, color=grey, position=(14, 5), locked=False
+  - ball, color=blue, position=(4, 6)
+  - ball, color=red, position=(15, 6)
+  - box, color=yellow, position=(17, 6)
+  - door, color=blue, position=(9, 7), locked=False
+  - ball, color=yellow, position=(9, 8)
+  - key, color=yellow, position=(11, 8)
+  - door, color=yellow, position=(7, 9), locked=False
+  - box, color=purple, position=(10, 9)
+  - ball, color=purple, position=(12, 9)
+  - key, color=grey, position=(20, 10)
+  - box, color=red, position=(15, 11)
+  - ball, color=red, position=(18, 12)
+  - door, color=purple, position=(14, 13), locked=False
+  - key, color=purple, position=(17, 13)
+  - door, color=red, position=(5, 14), locked=False
+  - door, color=purple, position=(10, 14), locked=False
+  - door, color=red, position=(19, 14), locked=False
+  - key, color=purple, position=(10, 15)
+  - box, color=yellow, position=(17, 15)
+  - box, color=green, position=(5, 18)
+  - box, color=green, position=(16, 18)
+  - door, color=purple, position=(7, 20), locked=False
+- Mission: 'pick up the blue ball and go to the blue door'","((6, 9), 3)","right, toggle, forward, forward, forward, left, pickup, right, right, drop, left, left, forward, toggle, forward, forward, forward, forward, forward, forward, left, forward, toggle, forward, forward, forward, forward, left, forward, forward, forward, pickup","((4, 5), 1)"
+7793,BabyAI-BossLevel-v0,294,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (1, 16)
+- Agent facing direction: south (toward (1, 17))
+- Objects in environment:
+  - ball, color=green, position=(5, 1)
+  - box, color=grey, position=(11, 1)
+  - ball, color=blue, position=(13, 1)
+  - door, color=yellow, position=(14, 1), locked=False
+  - key, color=grey, position=(10, 2)
+  - box, color=red, position=(13, 2)
+  - ball, color=purple, position=(3, 5)
+  - ball, color=green, position=(16, 5)
+  - box, color=grey, position=(20, 5)
+  - door, color=purple, position=(4, 7), locked=False
+  - door, color=purple, position=(18, 7), locked=False
+  - ball, color=blue, position=(2, 8)
+  - box, color=grey, position=(8, 9)
+  - box, color=blue, position=(13, 9)
+  - door, color=yellow, position=(14, 9), locked=False
+  - key, color=yellow, position=(18, 10)
+  - door, color=green, position=(7, 11), locked=False
+  - key, color=red, position=(15, 12)
+  - ball, color=grey, position=(13, 13)
+  - door, color=red, position=(5, 14), locked=False
+  - ball, color=blue, position=(10, 15)
+  - ball, color=green, position=(5, 16)
+  - key, color=yellow, position=(11, 18)
+  - door, color=grey, position=(14, 18), locked=False
+  - key, color=grey, position=(4, 20)
+  - door, color=blue, position=(7, 20), locked=False
+- Mission: 'pick up a yellow key, then go to the red box'","((1, 16), 1)","forward, forward, forward, left, forward, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, forward, forward, forward, left, forward, pickup, drop, left, forward, forward, forward, left, forward, right, forward, forward, right, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, forward, forward, right, forward, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, pickup, left, drop, right, forward, right, toggle, forward, forward, forward, forward, forward, left, forward, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, toggle, forward, pickup, right, right, forward, drop, right, right, forward, forward, left","((13, 1), 1)"
+7861,BabyAI-BossLevel-v0,362,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (16, 11)
+- Agent facing direction: west (toward (15, 11))
+- Objects in environment:
+  - ball, color=grey, position=(19, 1)
+  - door, color=blue, position=(14, 2), locked=False
+  - ball, color=purple, position=(13, 3)
+  - key, color=green, position=(10, 4)
+  - door, color=green, position=(7, 5), locked=False
+  - ball, color=red, position=(10, 5)
+  - box, color=yellow, position=(16, 5)
+  - ball, color=yellow, position=(19, 5)
+  - door, color=green, position=(1, 7), locked=False
+  - door, color=red, position=(15, 7), locked=False
+  - ball, color=green, position=(1, 8)
+  - key, color=yellow, position=(18, 8)
+  - door, color=blue, position=(7, 9), locked=False
+  - ball, color=yellow, position=(2, 10)
+  - ball, color=yellow, position=(5, 11)
+  - key, color=purple, position=(8, 12)
+  - door, color=green, position=(4, 14), locked=False
+  - door, color=purple, position=(18, 14), locked=False
+  - key, color=red, position=(12, 15)
+  - box, color=grey, position=(20, 15)
+  - box, color=blue, position=(12, 16)
+  - key, color=green, position=(1, 17)
+  - box, color=red, position=(6, 18)
+  - key, color=yellow, position=(10, 18)
+  - key, color=grey, position=(13, 18)
+  - door, color=grey, position=(14, 18), locked=False
+- Mission: 'go to the red ball'","((16, 11), 2)","forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, left, toggle, forward, forward, forward, forward, left, forward, forward, forward, right","((11, 5), 2)"
+7656,BabyAI-BossLevel-v0,157,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (3, 6)
+- Agent facing direction: north (toward (3, 5))
+- Objects in environment:
+  - door, color=green, position=(7, 1), locked=False
+  - key, color=yellow, position=(13, 4)
+  - ball, color=purple, position=(9, 6)
+  - door, color=yellow, position=(14, 6), locked=False
+  - door, color=green, position=(2, 7), locked=False
+  - door, color=purple, position=(13, 7), locked=False
+  - key, color=green, position=(3, 8)
+  - key, color=red, position=(17, 8)
+  - key, color=yellow, position=(19, 8)
+  - key, color=yellow, position=(3, 9)
+  - door, color=yellow, position=(14, 9), locked=True
+  - ball, color=blue, position=(16, 9)
+  - key, color=green, position=(17, 9)
+  - door, color=green, position=(7, 10), locked=False
+  - ball, color=purple, position=(16, 10)
+  - box, color=red, position=(6, 11)
+  - key, color=green, position=(13, 11)
+  - key, color=green, position=(20, 11)
+  - door, color=grey, position=(1, 14), locked=False
+  - door, color=yellow, position=(9, 14), locked=False
+  - ball, color=red, position=(5, 15)
+  - box, color=yellow, position=(1, 16)
+  - key, color=red, position=(12, 16)
+  - box, color=green, position=(16, 16)
+  - ball, color=blue, position=(18, 16)
+  - door, color=blue, position=(7, 17), locked=False
+  - ball, color=yellow, position=(8, 18)
+  - box, color=purple, position=(11, 18)
+  - door, color=purple, position=(14, 20), locked=False
+- Mission: 'put the green box next to the purple box'","((3, 6), 3)","left, forward, left, toggle, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, forward, forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, forward, forward, forward, left, forward, forward, forward, pickup, left, forward, left, forward, forward, forward, right, forward, forward, forward, forward, right, drop","((11, 20), 3)"
+7932,BabyAI-BossLevel-v0,433,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (3, 13)
+- Agent facing direction: east (toward (4, 13))
+- Objects in environment:
+  - box, color=yellow, position=(11, 1)
+  - door, color=yellow, position=(7, 2), locked=False
+  - door, color=blue, position=(14, 2), locked=False
+  - key, color=red, position=(18, 2)
+  - ball, color=green, position=(15, 3)
+  - box, color=grey, position=(18, 3)
+  - ball, color=blue, position=(12, 5)
+  - box, color=purple, position=(18, 6)
+  - door, color=yellow, position=(3, 7), locked=False
+  - door, color=green, position=(11, 7), locked=False
+  - box, color=red, position=(6, 8)
+  - box, color=purple, position=(8, 8)
+  - box, color=purple, position=(12, 8)
+  - door, color=grey, position=(7, 9), locked=False
+  - key, color=green, position=(9, 11)
+  - door, color=grey, position=(14, 12), locked=True
+  - box, color=blue, position=(11, 13)
+  - key, color=grey, position=(13, 13)
+  - door, color=yellow, position=(6, 14), locked=False
+  - door, color=green, position=(12, 14), locked=False
+  - door, color=green, position=(14, 15), locked=False
+  - box, color=blue, position=(20, 15)
+  - box, color=grey, position=(1, 16)
+  - box, color=blue, position=(10, 16)
+  - ball, color=red, position=(5, 18)
+  - key, color=grey, position=(8, 18)
+  - key, color=grey, position=(1, 20)
+  - ball, color=blue, position=(9, 20)
+- Mission: 'go to a door'","((3, 13), 0)","forward, forward, forward, right","((6, 13), 1)"
+7715,BabyAI-BossLevel-v0,216,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (18, 20)
+- Agent facing direction: west (toward (17, 20))
+- Objects in environment:
+  - box, color=grey, position=(4, 1)
+  - box, color=red, position=(20, 1)
+  - door, color=blue, position=(14, 2), locked=False
+  - box, color=blue, position=(18, 2)
+  - ball, color=green, position=(3, 5)
+  - box, color=yellow, position=(11, 5)
+  - door, color=yellow, position=(7, 6), locked=False
+  - door, color=yellow, position=(17, 7), locked=False
+  - ball, color=purple, position=(1, 8)
+  - key, color=purple, position=(5, 10)
+  - door, color=red, position=(14, 11), locked=False
+  - ball, color=blue, position=(18, 11)
+  - ball, color=purple, position=(20, 12)
+  - key, color=grey, position=(12, 13)
+  - door, color=blue, position=(1, 14), locked=False
+  - door, color=green, position=(9, 14), locked=False
+  - door, color=yellow, position=(19, 14), locked=False
+  - box, color=green, position=(17, 15)
+  - key, color=green, position=(8, 17)
+  - key, color=red, position=(15, 18)
+  - key, color=green, position=(16, 18)
+  - box, color=red, position=(11, 19)
+  - key, color=yellow, position=(12, 19)
+  - box, color=yellow, position=(6, 20)
+  - door, color=yellow, position=(7, 20), locked=False
+  - key, color=purple, position=(20, 20)
+- Mission: 'pick up a yellow box after you open the red door'","((18, 20), 2)","right, forward, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, forward, left, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, forward, forward, forward, forward, left, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, toggle, forward, pickup","((7, 20), 2)"
+7712,BabyAI-BossLevel-v0,213,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (15, 4)
+- Agent facing direction: east (toward (16, 4))
+- Objects in environment:
+  - box, color=green, position=(16, 2)
+  - key, color=purple, position=(11, 3)
+  - door, color=green, position=(14, 3), locked=False
+  - box, color=red, position=(8, 5)
+  - ball, color=purple, position=(12, 5)
+  - box, color=red, position=(3, 6)
+  - box, color=blue, position=(6, 6)
+  - door, color=grey, position=(4, 7), locked=False
+  - door, color=blue, position=(16, 7), locked=False
+  - key, color=green, position=(2, 8)
+  - box, color=grey, position=(8, 8)
+  - door, color=yellow, position=(7, 10), locked=False
+  - ball, color=blue, position=(16, 10)
+  - ball, color=yellow, position=(20, 11)
+  - key, color=blue, position=(9, 13)
+  - box, color=blue, position=(11, 13)
+  - door, color=grey, position=(12, 14), locked=False
+  - door, color=blue, position=(17, 14), locked=False
+  - box, color=yellow, position=(10, 16)
+  - key, color=purple, position=(16, 16)
+  - door, color=red, position=(7, 17), locked=False
+  - box, color=grey, position=(15, 17)
+  - box, color=green, position=(15, 18)
+  - key, color=purple, position=(19, 18)
+  - ball, color=red, position=(6, 19)
+  - door, color=red, position=(14, 20), locked=False
+- Mission: 'put a key next to the green door after you pick up the green key'","((15, 4), 0)","forward, right, forward, forward, toggle, forward, forward, forward, left, forward, right, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, toggle, forward, forward, forward, right, forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, right, forward, pickup, drop, pickup, right, forward, forward, forward, forward, right, forward, left, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, right, forward, forward, forward, forward, forward, left, drop","((16, 3), 2)"
+7998,BabyAI-BossLevel-v0,499,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 13)
+- Agent facing direction: east (toward (10, 13))
+- Objects in environment:
+  - ball, color=green, position=(12, 2)
+  - door, color=blue, position=(7, 5), locked=False
+  - ball, color=purple, position=(12, 5)
+  - box, color=grey, position=(15, 6)
+  - key, color=grey, position=(17, 6)
+  - door, color=grey, position=(10, 7), locked=False
+  - door, color=blue, position=(16, 7), locked=False
+  - key, color=blue, position=(13, 8)
+  - door, color=blue, position=(14, 8), locked=False
+  - box, color=purple, position=(17, 8)
+  - key, color=green, position=(4, 9)
+  - door, color=purple, position=(7, 9), locked=False
+  - key, color=green, position=(4, 10)
+  - box, color=purple, position=(5, 10)
+  - ball, color=purple, position=(3, 12)
+  - box, color=green, position=(9, 12)
+  - door, color=yellow, position=(5, 14), locked=False
+  - door, color=yellow, position=(17, 14), locked=False
+  - door, color=yellow, position=(7, 16), locked=False
+  - key, color=yellow, position=(1, 17)
+  - ball, color=grey, position=(9, 17)
+  - box, color=green, position=(15, 17)
+  - ball, color=purple, position=(15, 18)
+  - box, color=blue, position=(20, 18)
+  - key, color=yellow, position=(5, 19)
+  - key, color=blue, position=(11, 20)
+- Mission: 'open a door on your left after you put a blue key next to a purple ball'","((9, 13), 0)","forward, forward, forward, forward, left, forward, forward, forward, forward, pickup, forward, left, forward, forward, forward, right, toggle, forward, forward, forward, right, drop, right, forward, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done, done","((10, 6), 1)"
+7757,BabyAI-BossLevel-v0,258,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (8, 17)
+- Agent facing direction: west (toward (7, 17))
+- Objects in environment:
+  - key, color=grey, position=(13, 1)
+  - box, color=red, position=(4, 2)
+  - key, color=grey, position=(4, 3)
+  - key, color=purple, position=(11, 3)
+  - ball, color=green, position=(15, 3)
+  - key, color=yellow, position=(17, 3)
+  - key, color=purple, position=(5, 4)
+  - door, color=grey, position=(7, 4), locked=False
+  - key, color=blue, position=(13, 4)
+  - key, color=blue, position=(15, 5)
+  - ball, color=blue, position=(13, 6)
+  - door, color=blue, position=(14, 6), locked=False
+  - door, color=green, position=(3, 7), locked=False
+  - door, color=yellow, position=(13, 7), locked=False
+  - door, color=grey, position=(20, 7), locked=False
+  - key, color=grey, position=(12, 8)
+  - door, color=grey, position=(14, 8), locked=False
+  - key, color=red, position=(10, 9)
+  - box, color=red, position=(4, 12)
+  - ball, color=yellow, position=(9, 12)
+  - door, color=green, position=(2, 14), locked=False
+  - door, color=purple, position=(13, 14), locked=False
+  - door, color=purple, position=(18, 14), locked=False
+  - key, color=yellow, position=(1, 15)
+  - key, color=yellow, position=(16, 15)
+  - key, color=green, position=(11, 16)
+  - door, color=grey, position=(14, 20), locked=False
+  - key, color=red, position=(20, 20)
+- Mission: 'put a ball next to a grey door after you put a box next to a blue key and go to a box'","((8, 17), 2)","right, forward, forward, right, forward, forward, forward, forward, forward, left, toggle, forward, forward, forward, forward, forward, forward, forward, toggle, forward, pickup, right, right, forward, forward, drop, right, right, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, right, forward, left, toggle, forward, forward, right, forward, forward, left, forward, pickup, left, forward, left, forward, right, forward, left, forward, forward, forward, forward, forward, drop, right, forward, forward, left, forward, forward, right, forward, forward, forward, pickup, right, right, drop","((13, 9), 3)"
+7740,BabyAI-BossLevel-v0,241,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (1, 18)
+- Agent facing direction: south (toward (1, 19))
+- Objects in environment:
+  - door, color=grey, position=(14, 1), locked=False
+  - ball, color=grey, position=(15, 1)
+  - box, color=purple, position=(2, 2)
+  - key, color=grey, position=(5, 2)
+  - box, color=red, position=(13, 2)
+  - door, color=red, position=(7, 3), locked=False
+  - ball, color=yellow, position=(8, 3)
+  - ball, color=red, position=(20, 3)
+  - box, color=yellow, position=(13, 4)
+  - box, color=blue, position=(4, 5)
+  - key, color=blue, position=(8, 6)
+  - door, color=yellow, position=(10, 7), locked=False
+  - door, color=grey, position=(15, 7), locked=False
+  - ball, color=grey, position=(18, 8)
+  - ball, color=red, position=(20, 8)
+  - door, color=purple, position=(14, 10), locked=False
+  - key, color=grey, position=(15, 10)
+  - ball, color=green, position=(4, 11)
+  - ball, color=purple, position=(15, 11)
+  - door, color=grey, position=(7, 12), locked=True
+  - key, color=green, position=(10, 12)
+  - ball, color=purple, position=(17, 13)
+  - door, color=red, position=(13, 14), locked=False
+  - door, color=green, position=(16, 14), locked=False
+  - box, color=green, position=(5, 15)
+  - door, color=purple, position=(7, 18), locked=False
+  - door, color=grey, position=(14, 18), locked=False
+  - ball, color=yellow, position=(19, 18)
+  - key, color=grey, position=(1, 20)
+- Mission: 'put a key next to the purple box after you open a grey door and pick up a ball'","((1, 18), 1)","left, forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, pickup, drop, left, forward, forward, forward, left, forward, forward, right, toggle, forward, forward, forward, forward, forward, left, pickup, forward, toggle, forward, forward, forward, forward, forward, right, forward, forward, toggle, forward, forward, forward, forward, forward, left, forward, right, drop, left, pickup, left, drop, left, left, pickup, left, forward, toggle, forward, forward, forward, forward, forward, drop","((3, 3), 2)"
+7933,BabyAI-BossLevel-v0,434,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (11, 20)
+- Agent facing direction: north (toward (11, 19))
+- Objects in environment:
+  - box, color=green, position=(6, 1)
+  - key, color=red, position=(15, 3)
+  - ball, color=yellow, position=(18, 3)
+  - box, color=purple, position=(20, 3)
+  - door, color=red, position=(14, 4), locked=False
+  - box, color=blue, position=(11, 5)
+  - box, color=red, position=(2, 6)
+  - door, color=yellow, position=(7, 6), locked=False
+  - door, color=grey, position=(2, 7), locked=False
+  - door, color=green, position=(7, 8), locked=False
+  - key, color=purple, position=(16, 8)
+  - box, color=yellow, position=(6, 9)
+  - box, color=grey, position=(12, 10)
+  - key, color=yellow, position=(15, 10)
+  - key, color=red, position=(15, 11)
+  - key, color=yellow, position=(6, 12)
+  - box, color=red, position=(2, 13)
+  - door, color=green, position=(6, 14), locked=False
+  - door, color=purple, position=(8, 14), locked=False
+  - door, color=red, position=(15, 14), locked=True
+  - door, color=purple, position=(7, 15), locked=False
+  - box, color=green, position=(8, 16)
+  - door, color=purple, position=(14, 16), locked=False
+  - ball, color=red, position=(5, 17)
+  - ball, color=red, position=(2, 18)
+  - box, color=yellow, position=(13, 18)
+  - ball, color=blue, position=(15, 18)
+  - box, color=purple, position=(8, 19)
+- Mission: 'put the blue box next to a yellow key after you pick up the yellow ball'","((11, 20), 3)","forward, forward, forward, forward, forward, left, forward, forward, forward, toggle, forward, forward, right, toggle, forward, forward, left, forward, forward, forward, right, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, pickup, right, right, forward, drop, left, left, forward, forward, right, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, right, toggle, forward, forward, forward, forward, forward, left, pickup, drop, left, forward, forward, forward, forward, forward, forward, forward, left, pickup, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, left, forward, forward, forward, right, forward, forward, forward, drop","((5, 11), 1)"
+7654,BabyAI-BossLevel-v0,155,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (3, 8)
+- Agent facing direction: east (toward (4, 8))
+- Objects in environment:
+  - door, color=purple, position=(7, 1), locked=False
+  - ball, color=purple, position=(8, 2)
+  - ball, color=yellow, position=(10, 2)
+  - key, color=blue, position=(16, 2)
+  - key, color=grey, position=(8, 3)
+  - box, color=blue, position=(5, 4)
+  - ball, color=green, position=(17, 4)
+  - ball, color=yellow, position=(2, 5)
+  - door, color=green, position=(14, 6), locked=False
+  - ball, color=blue, position=(15, 6)
+  - door, color=purple, position=(18, 7), locked=False
+  - key, color=purple, position=(10, 9)
+  - ball, color=red, position=(18, 9)
+  - door, color=red, position=(7, 10), locked=False
+  - key, color=red, position=(2, 11)
+  - door, color=grey, position=(14, 11), locked=False
+  - ball, color=purple, position=(3, 12)
+  - box, color=purple, position=(6, 12)
+  - box, color=grey, position=(17, 12)
+  - box, color=grey, position=(1, 13)
+  - ball, color=green, position=(12, 13)
+  - door, color=purple, position=(2, 14), locked=False
+  - door, color=grey, position=(12, 14), locked=False
+  - key, color=purple, position=(20, 15)
+  - box, color=green, position=(13, 16)
+  - ball, color=blue, position=(9, 18)
+  - door, color=grey, position=(14, 19), locked=True
+- Mission: 'put the green box next to the box in front of you after you go to a key'","((3, 8), 0)","right, forward, forward, forward, right, right, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, right, forward, forward, pickup, right, drop, left, forward, toggle, forward, forward, forward, left, pickup, left, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, left, drop","((6, 10), 1)"
+7675,BabyAI-BossLevel-v0,176,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (20, 18)
+- Agent facing direction: north (toward (20, 17))
+- Objects in environment:
+  - box, color=red, position=(5, 1)
+  - key, color=green, position=(6, 1)
+  - box, color=red, position=(19, 1)
+  - door, color=green, position=(7, 2), locked=False
+  - door, color=green, position=(14, 4), locked=False
+  - door, color=blue, position=(6, 7), locked=False
+  - door, color=yellow, position=(19, 7), locked=False
+  - box, color=green, position=(5, 8)
+  - ball, color=yellow, position=(8, 8)
+  - box, color=red, position=(9, 9)
+  - key, color=grey, position=(18, 9)
+  - key, color=yellow, position=(6, 10)
+  - key, color=grey, position=(5, 11)
+  - ball, color=blue, position=(17, 13)
+  - door, color=green, position=(6, 14), locked=False
+  - door, color=grey, position=(8, 14), locked=False
+  - door, color=grey, position=(19, 14), locked=False
+  - ball, color=grey, position=(4, 17)
+  - ball, color=grey, position=(6, 17)
+  - box, color=red, position=(1, 18)
+  - door, color=grey, position=(7, 18), locked=False
+  - ball, color=yellow, position=(16, 18)
+  - ball, color=grey, position=(4, 19)
+  - key, color=purple, position=(17, 19)
+  - ball, color=red, position=(11, 20)
+  - box, color=red, position=(15, 20)
+- Mission: 'put a ball next to the grey door on your left and pick up a ball'","((20, 18), 3)","left, forward, forward, forward, pickup, right, forward, forward, forward, right, forward, drop","((18, 15), 0)"
+7624,BabyAI-BossLevel-v0,125,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 19)
+- Agent facing direction: east (toward (10, 19))
+- Objects in environment:
+  - box, color=green, position=(13, 1)
+  - door, color=blue, position=(14, 1), locked=False
+  - key, color=yellow, position=(17, 1)
+  - ball, color=yellow, position=(1, 3)
+  - door, color=blue, position=(7, 3), locked=False
+  - key, color=yellow, position=(13, 3)
+  - key, color=purple, position=(6, 4)
+  - ball, color=yellow, position=(10, 4)
+  - ball, color=green, position=(16, 5)
+  - key, color=purple, position=(19, 5)
+  - key, color=green, position=(15, 6)
+  - door, color=red, position=(6, 7), locked=False
+  - door, color=red, position=(10, 7), locked=False
+  - key, color=green, position=(6, 8)
+  - door, color=grey, position=(14, 9), locked=False
+  - ball, color=red, position=(15, 11)
+  - box, color=purple, position=(20, 11)
+  - box, color=yellow, position=(15, 12)
+  - box, color=purple, position=(13, 13)
+  - door, color=purple, position=(5, 14), locked=False
+  - box, color=purple, position=(11, 15)
+  - door, color=green, position=(7, 16), locked=False
+  - ball, color=red, position=(16, 16)
+  - box, color=green, position=(8, 18)
+  - door, color=red, position=(14, 19), locked=False
+  - box, color=yellow, position=(9, 20)
+- Mission: 'pick up a green key and pick up a green key'","((9, 19), 0)","left, forward, forward, forward, left, forward, toggle, forward, forward, forward, right, forward, toggle, forward, forward, forward, forward, forward, forward, forward, right, pickup","((5, 8), 0)"
+7681,BabyAI-BossLevel-v0,182,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (20, 20)
+- Agent facing direction: east (toward (21, 20))
+- Objects in environment:
+  - door, color=red, position=(14, 1), locked=False
+  - door, color=purple, position=(7, 5), locked=False
+  - key, color=blue, position=(11, 6)
+  - door, color=yellow, position=(1, 7), locked=False
+  - door, color=yellow, position=(9, 7), locked=False
+  - ball, color=purple, position=(2, 8)
+  - box, color=yellow, position=(4, 8)
+  - box, color=green, position=(12, 8)
+  - key, color=yellow, position=(13, 9)
+  - door, color=yellow, position=(14, 9), locked=False
+  - door, color=blue, position=(7, 10), locked=False
+  - ball, color=purple, position=(9, 10)
+  - box, color=yellow, position=(13, 10)
+  - ball, color=grey, position=(16, 10)
+  - key, color=red, position=(8, 11)
+  - key, color=grey, position=(16, 11)
+  - ball, color=red, position=(20, 11)
+  - box, color=blue, position=(9, 12)
+  - ball, color=yellow, position=(16, 12)
+  - box, color=purple, position=(11, 13)
+  - box, color=purple, position=(19, 13)
+  - door, color=grey, position=(13, 14), locked=False
+  - door, color=blue, position=(19, 14), locked=False
+  - key, color=blue, position=(5, 15)
+  - door, color=purple, position=(7, 16), locked=False
+  - door, color=purple, position=(14, 16), locked=False
+  - key, color=grey, position=(10, 19)
+  - box, color=yellow, position=(9, 20)
+- Mission: 'open the grey door'","((20, 20), 0)","left, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, toggle, forward, forward, right, forward, toggle","((13, 15), 3)"
+7982,BabyAI-BossLevel-v0,483,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (9, 5)
+- Agent facing direction: south (toward (9, 6))
+- Objects in environment:
+  - door, color=yellow, position=(7, 2), locked=False
+  - ball, color=yellow, position=(11, 2)
+  - door, color=green, position=(14, 2), locked=False
+  - key, color=blue, position=(16, 2)
+  - ball, color=purple, position=(3, 6)
+  - ball, color=grey, position=(13, 6)
+  - door, color=green, position=(9, 7), locked=False
+  - door, color=purple, position=(20, 7), locked=False
+  - ball, color=yellow, position=(8, 9)
+  - box, color=red, position=(20, 9)
+  - door, color=grey, position=(7, 10), locked=False
+  - ball, color=blue, position=(5, 12)
+  - box, color=blue, position=(11, 13)
+  - door, color=yellow, position=(10, 14), locked=False
+  - door, color=blue, position=(14, 15), locked=False
+  - ball, color=blue, position=(1, 17)
+  - key, color=blue, position=(13, 17)
+  - box, color=yellow, position=(19, 17)
+  - ball, color=blue, position=(20, 17)
+  - door, color=grey, position=(7, 18), locked=False
+  - ball, color=purple, position=(12, 18)
+  - ball, color=red, position=(9, 19)
+  - ball, color=blue, position=(15, 19)
+  - box, color=grey, position=(19, 19)
+  - ball, color=grey, position=(17, 20)
+  - ball, color=blue, position=(18, 20)
+- Mission: 'go to the grey box'","((9, 5), 1)","forward, toggle, forward, forward, forward, forward, forward, forward, forward, left, forward, right, toggle, forward, forward, left, forward, forward, forward, toggle, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, left","((18, 19), 0)"
+7747,BabyAI-BossLevel-v0,248,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (18, 3)
+- Agent facing direction: east (toward (19, 3))
+- Objects in environment:
+  - box, color=blue, position=(11, 1)
+  - key, color=blue, position=(13, 1)
+  - ball, color=green, position=(19, 1)
+  - ball, color=grey, position=(10, 3)
+  - ball, color=green, position=(13, 3)
+  - box, color=yellow, position=(1, 4)
+  - door, color=green, position=(7, 4), locked=False
+  - ball, color=purple, position=(1, 5)
+  - box, color=grey, position=(3, 5)
+  - ball, color=yellow, position=(18, 5)
+  - key, color=grey, position=(4, 6)
+  - ball, color=red, position=(16, 6)
+  - door, color=green, position=(4, 7), locked=False
+  - door, color=grey, position=(15, 7), locked=False
+  - key, color=grey, position=(1, 8)
+  - door, color=grey, position=(7, 8), locked=False
+  - door, color=yellow, position=(14, 12), locked=False
+  - ball, color=blue, position=(2, 13)
+  - ball, color=green, position=(9, 13)
+  - door, color=red, position=(6, 14), locked=False
+  - door, color=grey, position=(19, 14), locked=False
+  - box, color=yellow, position=(3, 16)
+  - key, color=blue, position=(13, 18)
+  - key, color=purple, position=(19, 18)
+  - box, color=green, position=(5, 19)
+  - door, color=purple, position=(7, 20), locked=False
+- Mission: 'go to a green door and put the green ball in front of you next to the purple door'","((18, 3), 0)","right, forward, right, forward, forward, forward, left, forward, forward, toggle, forward, forward, forward, forward, forward, forward, right, toggle, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, left, toggle, forward, forward, forward, forward, right, right, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, left, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, pickup, right, forward, forward, forward, right, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, left, forward, forward, left, forward, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, drop","((6, 19), 1)"
+7780,BabyAI-BossLevel-v0,281,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (8, 6)
+- Agent facing direction: south (toward (8, 7))
+- Objects in environment:
+  - ball, color=purple, position=(2, 1)
+  - ball, color=red, position=(4, 2)
+  - key, color=red, position=(20, 2)
+  - door, color=grey, position=(7, 4), locked=False
+  - box, color=blue, position=(5, 5)
+  - door, color=yellow, position=(14, 5), locked=False
+  - key, color=green, position=(3, 6)
+  - key, color=yellow, position=(9, 6)
+  - door, color=blue, position=(3, 7), locked=False
+  - door, color=green, position=(13, 7), locked=False
+  - key, color=red, position=(5, 9)
+  - door, color=blue, position=(7, 9), locked=False
+  - door, color=yellow, position=(14, 10), locked=False
+  - key, color=green, position=(15, 10)
+  - ball, color=grey, position=(17, 10)
+  - key, color=purple, position=(2, 11)
+  - box, color=grey, position=(19, 11)
+  - key, color=red, position=(20, 12)
+  - key, color=blue, position=(6, 13)
+  - box, color=red, position=(19, 13)
+  - door, color=purple, position=(6, 14), locked=False
+  - ball, color=yellow, position=(11, 15)
+  - ball, color=purple, position=(20, 18)
+  - door, color=yellow, position=(7, 19), locked=False
+  - box, color=red, position=(13, 19)
+  - door, color=green, position=(14, 19), locked=False
+  - box, color=grey, position=(15, 20)
+- Mission: 'pick up a purple ball after you put the blue box next to a green door'","((8, 6), 1)","left, left, forward, forward, left, toggle, forward, forward, forward, left, pickup, left, forward, forward, forward, forward, forward, forward, forward, forward, right, forward, drop, right, forward, forward, forward, forward, forward, right, forward, left, forward, forward, forward, forward, forward, forward, right, forward, forward, pickup","((2, 2), 3)"
+7621,BabyAI-BossLevel-v0,122,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (13, 4)
+- Agent facing direction: north (toward (13, 3))
+- Objects in environment:
+  - key, color=grey, position=(20, 1)
+  - door, color=red, position=(14, 2), locked=False
+  - key, color=red, position=(16, 3)
+  - key, color=grey, position=(2, 4)
+  - ball, color=red, position=(3, 4)
+  - box, color=blue, position=(8, 4)
+  - key, color=yellow, position=(17, 5)
+  - door, color=yellow, position=(7, 6), locked=False
+  - door, color=purple, position=(5, 7), locked=False
+  - door, color=yellow, position=(9, 7), locked=False
+  - door, color=red, position=(18, 7), locked=False
+  - key, color=green, position=(12, 8)
+  - key, color=green, position=(5, 9)
+  - key, color=purple, position=(6, 9)
+  - door, color=blue, position=(14, 9), locked=False
+  - door, color=purple, position=(7, 10), locked=False
+  - ball, color=yellow, position=(9, 10)
+  - box, color=yellow, position=(9, 11)
+  - ball, color=green, position=(2, 12)
+  - ball, color=red, position=(5, 12)
+  - key, color=red, position=(8, 12)
+  - key, color=green, position=(1, 13)
+  - door, color=yellow, position=(1, 14), locked=False
+  - door, color=grey, position=(8, 14), locked=False
+  - door, color=red, position=(19, 14), locked=False
+  - door, color=grey, position=(7, 15), locked=False
+  - box, color=purple, position=(13, 17)
+  - ball, color=blue, position=(17, 18)
+  - ball, color=blue, position=(20, 18)
+- Mission: 'put a green key next to the blue box, then go to the yellow box and put a blue ball next to a purple door'","((13, 4), 3)","left, forward, forward, forward, forward, left, forward, forward, toggle, forward, forward, left, forward, forward, pickup, right, right, forward, forward, right, forward, forward, forward, drop, right, right, forward, forward, forward, forward, left, forward, right, forward, forward, right, right, forward, forward, right, forward, forward, forward, toggle, forward, forward, forward, forward, forward, forward, right, forward, forward, forward, forward, toggle, forward, forward, forward, forward, forward, left, pickup, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, forward, left, drop","((8, 9), 1)"
+7772,BabyAI-BossLevel-v0,273,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 3x3
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 22x22
+- Agent initial position: (3, 8)
+- Agent facing direction: north (toward (3, 7))
+- Objects in environment:
+  - door, color=green, position=(7, 1), locked=False
+  - key, color=grey, position=(17, 1)
+  - key, color=red, position=(3, 2)
+  - key, color=blue, position=(8, 2)
+  - box, color=blue, position=(19, 3)
+  - ball, color=green, position=(2, 4)
+  - key, color=yellow, position=(8, 4)
+  - key, color=green, position=(13, 4)
+  - key, color=green, position=(3, 5)
+  - ball, color=green, position=(5, 5)
+  - ball, color=green, position=(18, 5)
+  - ball, color=purple, position=(2, 6)
+  - door, color=green, position=(11, 7), locked=False
+  - door, color=grey, position=(20, 7), locked=True
+  - door, color=red, position=(7, 9), locked=False
+  - door, color=yellow, position=(14, 9), locked=False
+  - ball, color=purple, position=(18, 9)
+  - key, color=grey, position=(8, 12)
+  - ball, color=grey, position=(5, 13)
+  - door, color=purple, position=(3, 14), locked=False
+  - box, color=green, position=(12, 15)
+  - door, color=green, position=(7, 17), locked=False
+  - ball, color=green, position=(10, 17)
+  - ball, color=yellow, position=(12, 18)
+  - key, color=blue, position=(10, 19)
+  - ball, color=green, position=(12, 19)
+  - door, color=grey, position=(14, 20), locked=False
+- Mission: 'open a door'","((3, 8), 3)","right, forward, forward, forward, right, forward, left, toggle","((6, 9), 0)"

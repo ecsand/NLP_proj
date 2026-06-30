@@ -1,0 +1,134 @@
+[
+  {
+    "task": "wordle",
+    "target_word": "FOYER",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 6,
+    "runtime_seconds": 130.606,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "octordle",
+    "target_words": [
+      "FOYER",
+      "MOOSE",
+      "SKIFF",
+      "CRONE",
+      "SAVOR",
+      "GLASS",
+      "SERUM",
+      "LYMPH"
+    ],
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "turns_used": 13,
+    "runtime_seconds": 258.14,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  {
+    "task": "followup",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 2.516,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "raw_task": {
+      "text_preview": "BETTY: It's unbelievable!\nCOCO: I told ya.\nBETTY: Wow!\nCOCO: Now I guess you and your Aunt have an u...",
+      "expected_status": "Easy"
+    },
+    "agent_analysis": "The dialogue concludes with a clear exchange of gratitude and a standard farewell ('See you later honey'), indicating that the topic of the apartment handover and introduction is fully resolved. There are no open questions or unresolved tensions left hanging."
+  },
+  {
+    "task": "followup",
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 2.23,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "raw_task": {
+      "text_preview": "HELENA: When did John divorce?\nMARGIE: Two or three years ago.\nHELENA: What was she like?\nMARGIE: Su...",
+      "expected_status": "Not Easy"
+    },
+    "agent_analysis": "The dialogue ends with Margie delivering a descriptive statement about John's behavior and drinking habits, which serves as a complete answer to Helena's previous question about what 'crashed' meant. There are no open questions, unresolved demands, or dangling emotional tensions that require an immediate response, indicating a natural pause or conclusion to this specific topic."
+  },
+  {
+    "task": "babybench",
+    "difficulty": "easy",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": true,
+    "runtime_seconds": 2.014,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": true,
+      "dir": true
+    },
+    "trace_log": "The agent starts at (4, 4) facing West (direction index 2). The action 'forward' moves the agent 1 step in the current direction. Moving West from (4, 4) results in the new position (3, 4). The direction remains unchanged.",
+    "target": "((3, 4), 2)",
+    "output": "step_by_step_coordinate_tracking=\"The agent starts at (4, 4) facing West (direction index 2). The action 'forward' moves the agent 1 step in the current direction. Moving West from (4, 4) results in the new position (3, 4). The direction remains unchanged.\" predicted_final_x=3 predicted_final_y=4 predicted_final_dir=2"
+  },
+  {
+    "task": "babybench",
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 13.285,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "coordinates_matched": {
+      "x": true,
+      "y": false,
+      "dir": true
+    },
+    "trace_log": "The agent starts at (13, 1) facing West (2). It moves forward to (12, 1), turns Left to face South (1), and moves forward three times to (12, 4). It then turns Right to face West (2), moves to (11, 4), turns Left to face South (1), and moves to (11, 6). It toggles the blue door at (11, 7) and moves forward to (11, 7). It picks up the blue ball at (11, 8) after moving forward, then drops it. It turns Right twice to face North (3), moves to (11, 6), turns Right to face East (0), moves to (13, 6), turns Left to face North (3), picks up nothing, turns Left to face West (2), moves to (11, 6), drops nothing, turns Right twice to face East (0), moves to (13, 6), turns Left to face North (3), moves to (13, 5), turns Right to face East (0), toggles the yellow door at (14, 5) and moves forward to (14, 5). It continues moving East to (19, 5), turns Right to face South (1), toggles the blue door at (18, 7) is not on path, wait, the door is at (18,7). The agent is at (19,5). It moves forward to (19, 6), (19, 7). At (19, 7) it is adjacent to door at (18,7)? No, door is at (18,7). The agent is at (19,7). It moves forward to (19, 8), (19, 9), (19, 10), (19, 11), (19, 12). It turns Left to face West (2), moves to (18, 12), turns Left to face South (1), moves to (18, 13), turns Left to face East (0), moves to (19, 13), turns Right to face South (1), moves to (19, 14), (19, 15), (19, 16), (19, 17), (19, 18), (19, 19). It turns Left to face West (2), moves to (18, 19), (17, 19), (16, 19), (15, 19), (14, 19). It toggles the green door at (14, 19) and moves forward to (14, 19) is the door position? No, door is at (14, 19). Agent was at (15, 19) facing West. Move forward to (14, 19). Toggle opens door. Move forward to (13, 19).",
+    "target": "((13, 5), 2)",
+    "output": "step_by_step_coordinate_tracking='The agent starts at (13, 1) facing West (2). It moves forward to (12, 1), turns Left to face South (1), and moves forward three times to (12, 4). It then turns Right to face West (2), moves to (11, 4), turns Left to face South (1), and moves to (11, 6). It toggles the blue door at (11, 7) and moves forward to (11, 7). It picks up the blue ball at (11, 8) after moving forward, then drops it. It turns Right twice to face North (3), moves to (11, 6), turns Right to face East (0), moves to (13, 6), turns Left to face North (3), picks up nothing, turns Left to face West (2), moves to (11, 6), drops nothing, turns Right twice to face East (0), moves to (13, 6), turns Left to face North (3), moves to (13, 5), turns Right to face East (0), toggles the yellow door at (14, 5) and moves forward to (14, 5). It continues moving East to (19, 5), turns Right to face South (1), toggles the blue door at (18, 7) is not on path, wait, the door is at (18,7). The agent is at (19,5). It moves forward to (19, 6), (19, 7). At (19, 7) it is adjacent to door at (18,7)? No, door is at (18,7). The agent is at (19,7). It moves forward to (19, 8), (19, 9), (19, 10), (19, 11), (19, 12). It turns Left to face West (2), moves to (18, 12), turns Left to face South (1), moves to (18, 13), turns Left to face East (0), moves to (19, 13), turns Right to face South (1), moves to (19, 14), (19, 15), (19, 16), (19, 17), (19, 18), (19, 19). It turns Left to face West (2), moves to (18, 19), (17, 19), (16, 19), (15, 19), (14, 19). It toggles the green door at (14, 19) and moves forward to (14, 19) is the door position? No, door is at (14, 19). Agent was at (15, 19) facing West. Move forward to (14, 19). Toggle opens door. Move forward to (13, 19).' predicted_final_x=13 predicted_final_y=19 predicted_final_dir=2"
+  },
+  {
+    "task": "arc",
+    "task_id": "0934a4d8",
+    "difficulty": "hard",
+    "architecture": "baseline",
+    "run_index": 1,
+    "passed": false,
+    "runtime_seconds": 10.529,
+    "tokens": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "deduced_rule": "The transformation identifies a rectangular block of cells filled with the value 8 (the 'mask') in the input grid. The output is generated by extracting the corresponding values from the symmetrically opposite positions across the horizontal center axis of the grid (i.e., for a grid of height H, the value at row r is taken from row H-1-r)."
+  }
+]

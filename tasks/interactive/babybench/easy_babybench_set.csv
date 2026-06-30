@@ -1,0 +1,651 @@
+,level_name,seed,env_description,initial_state,action_sequence,target_state
+362,BabyAI-GoToObj-v0,363,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 4)
+- Agent facing direction: west (toward (3, 4))
+- Objects in environment:
+  - box, color=blue, position=(2, 4)
+- Mission: 'go to the blue box'","((4, 4), 2)",forward,"((3, 4), 2)"
+73,BabyAI-GoToObj-v0,74,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 4)
+- Agent facing direction: north (toward (2, 3))
+- Objects in environment:
+  - box, color=red, position=(4, 4)
+- Mission: 'go to the red box'","((2, 4), 3)","right, forward","((3, 4), 0)"
+375,BabyAI-GoToObj-v0,376,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 3)
+- Agent facing direction: north (toward (2, 2))
+- Objects in environment:
+  - box, color=red, position=(5, 2)
+- Mission: 'go to the red box'","((2, 3), 3)","forward, right, forward, forward","((4, 2), 0)"
+155,BabyAI-GoToObj-v0,156,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 2)
+- Agent facing direction: south (toward (3, 3))
+- Objects in environment:
+  - box, color=red, position=(1, 5)
+- Mission: 'go to the red box'","((3, 2), 1)","forward, forward, forward, right, forward","((2, 5), 2)"
+104,BabyAI-GoToObj-v0,105,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 5)
+- Agent facing direction: north (toward (2, 4))
+- Objects in environment:
+  - box, color=yellow, position=(4, 3)
+- Mission: 'go to the yellow box'","((2, 5), 3)","forward, forward, right, forward","((3, 3), 0)"
+395,BabyAI-GoToObj-v0,396,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 3)
+- Agent facing direction: south (toward (5, 4))
+- Objects in environment:
+  - box, color=green, position=(6, 1)
+- Mission: 'go to the green box'","((5, 3), 1)","left, forward, left, forward","((6, 2), 3)"
+378,BabyAI-GoToObj-v0,379,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 4)
+- Agent facing direction: west (toward (4, 4))
+- Objects in environment:
+  - key, color=purple, position=(3, 3)
+- Mission: 'go to the purple key'","((5, 4), 2)","forward, forward, right","((3, 4), 3)"
+124,BabyAI-GoToObj-v0,125,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 6)
+- Agent facing direction: east (toward (4, 6))
+- Objects in environment:
+  - key, color=grey, position=(1, 4)
+- Mission: 'go to the grey key'","((3, 6), 0)","left, forward, forward, left, forward","((2, 4), 2)"
+68,BabyAI-GoToObj-v0,69,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 4)
+- Agent facing direction: north (toward (5, 3))
+- Objects in environment:
+  - ball, color=yellow, position=(3, 5)
+- Mission: 'go to the yellow ball'","((5, 4), 3)","left, forward, forward, left","((3, 4), 1)"
+451,BabyAI-GoToObj-v0,452,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 6)
+- Agent facing direction: east (toward (2, 6))
+- Objects in environment:
+  - key, color=purple, position=(6, 5)
+- Mission: 'go to the purple key'","((1, 6), 0)","forward, forward, forward, forward, forward, left","((6, 6), 3)"
+9,BabyAI-GoToObj-v0,10,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 1)
+- Agent facing direction: north (toward (2, 0))
+- Objects in environment:
+  - ball, color=red, position=(1, 6)
+- Mission: 'go to the red ball'","((2, 1), 3)","left, forward, left, forward, forward, forward, forward","((1, 5), 1)"
+194,BabyAI-GoToObj-v0,195,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 6)
+- Agent facing direction: south (toward (3, 7))
+- Objects in environment:
+  - box, color=green, position=(4, 1)
+- Mission: 'go to the green box'","((3, 6), 1)","left, forward, left, forward, forward, forward, forward","((4, 2), 3)"
+407,BabyAI-GoToObj-v0,408,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 4)
+- Agent facing direction: east (toward (3, 4))
+- Objects in environment:
+  - box, color=green, position=(1, 6)
+- Mission: 'go to the green box'","((2, 4), 0)","right, forward, forward, right","((2, 6), 2)"
+84,BabyAI-GoToObj-v0,85,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 3)
+- Agent facing direction: west (toward (3, 3))
+- Objects in environment:
+  - key, color=grey, position=(1, 3)
+- Mission: 'go to the grey key'","((4, 3), 2)","forward, forward","((2, 3), 2)"
+485,BabyAI-GoToObj-v0,486,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 6)
+- Agent facing direction: south (toward (2, 7))
+- Objects in environment:
+  - key, color=yellow, position=(6, 3)
+- Mission: 'go to the yellow key'","((2, 6), 1)","left, forward, forward, forward, forward, left, forward, forward","((6, 4), 3)"
+420,BabyAI-GoToObj-v0,421,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 1)
+- Agent facing direction: south (toward (1, 2))
+- Objects in environment:
+  - box, color=green, position=(2, 3)
+- Mission: 'go to the green box'","((1, 1), 1)","forward, forward, left","((1, 3), 0)"
+496,BabyAI-GoToObj-v0,497,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 3)
+- Agent facing direction: east (toward (2, 3))
+- Objects in environment:
+  - box, color=purple, position=(6, 5)
+- Mission: 'go to the purple box'","((1, 3), 0)","forward, forward, forward, forward, forward, right, forward","((6, 4), 1)"
+30,BabyAI-GoToObj-v0,31,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 5)
+- Agent facing direction: east (toward (5, 5))
+- Objects in environment:
+  - ball, color=grey, position=(2, 2)
+- Mission: 'go to the grey ball'","((4, 5), 0)","left, forward, forward, forward, left, forward","((3, 2), 2)"
+316,BabyAI-GoToObj-v0,317,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 6)
+- Agent facing direction: west (toward (4, 6))
+- Objects in environment:
+  - ball, color=blue, position=(6, 1)
+- Mission: 'go to the blue ball'","((5, 6), 2)","right, forward, forward, forward, forward, forward, right","((5, 1), 0)"
+409,BabyAI-GoToObj-v0,410,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 3)
+- Agent facing direction: north (toward (2, 2))
+- Objects in environment:
+  - box, color=yellow, position=(6, 6)
+- Mission: 'go to the yellow box'","((2, 3), 3)","right, forward, forward, forward, forward, right, forward, forward","((6, 5), 1)"
+491,BabyAI-GoToObj-v0,492,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (6, 6)
+- Agent facing direction: south (toward (6, 7))
+- Objects in environment:
+  - ball, color=purple, position=(3, 2)
+- Mission: 'go to the purple ball'","((6, 6), 1)","right, forward, forward, forward, right, forward, forward, forward","((3, 3), 3)"
+492,BabyAI-GoToObj-v0,493,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (6, 6)
+- Agent facing direction: north (toward (6, 5))
+- Objects in environment:
+  - key, color=red, position=(5, 3)
+- Mission: 'go to the red key'","((6, 6), 3)","forward, forward, forward, left","((6, 3), 2)"
+280,BabyAI-GoToObj-v0,281,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 3)
+- Agent facing direction: north (toward (4, 2))
+- Objects in environment:
+  - box, color=yellow, position=(3, 1)
+- Mission: 'go to the yellow box'","((4, 3), 3)","forward, forward, left","((4, 1), 2)"
+356,BabyAI-GoToObj-v0,357,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 2)
+- Agent facing direction: east (toward (6, 2))
+- Objects in environment:
+  - box, color=green, position=(2, 3)
+- Mission: 'go to the green box'","((5, 2), 0)","right, forward, right, forward, forward","((3, 3), 2)"
+76,BabyAI-GoToObj-v0,77,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 4)
+- Agent facing direction: north (toward (5, 3))
+- Objects in environment:
+  - box, color=green, position=(2, 2)
+- Mission: 'go to the green box'","((5, 4), 3)","forward, forward, left, forward, forward","((3, 2), 2)"
+462,BabyAI-GoToObj-v0,463,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 2)
+- Agent facing direction: west (toward (1, 2))
+- Objects in environment:
+  - box, color=green, position=(2, 5)
+- Mission: 'go to the green box'","((2, 2), 2)","left, forward, forward","((2, 4), 1)"
+498,BabyAI-GoToObj-v0,499,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 3)
+- Agent facing direction: south (toward (2, 4))
+- Objects in environment:
+  - box, color=green, position=(4, 3)
+- Mission: 'go to the green box'","((2, 3), 1)","left, forward","((3, 3), 0)"
+211,BabyAI-GoToObj-v0,212,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (6, 2)
+- Agent facing direction: south (toward (6, 3))
+- Objects in environment:
+  - key, color=grey, position=(6, 4)
+- Mission: 'go to the grey key'","((6, 2), 1)",forward,"((6, 3), 1)"
+101,BabyAI-GoToObj-v0,102,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 1)
+- Agent facing direction: west (toward (2, 1))
+- Objects in environment:
+  - key, color=purple, position=(6, 2)
+- Mission: 'go to the purple key'","((3, 1), 2)","left, forward, left, forward, forward","((5, 2), 0)"
+334,BabyAI-GoToObj-v0,335,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 2)
+- Agent facing direction: east (toward (2, 2))
+- Objects in environment:
+  - box, color=grey, position=(1, 4)
+- Mission: 'go to the grey box'","((1, 2), 0)","right, forward","((1, 3), 1)"
+402,BabyAI-GoToObj-v0,403,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 1)
+- Agent facing direction: east (toward (6, 1))
+- Objects in environment:
+  - box, color=yellow, position=(4, 6)
+- Mission: 'go to the yellow box'","((5, 1), 0)","right, forward, forward, forward, forward, forward, right","((5, 6), 2)"
+336,BabyAI-GoToObj-v0,337,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 2)
+- Agent facing direction: west (toward (0, 2))
+- Objects in environment:
+  - ball, color=red, position=(4, 4)
+- Mission: 'go to the red ball'","((1, 2), 2)","left, forward, forward, left, forward, forward","((3, 4), 0)"
+441,BabyAI-GoToObj-v0,442,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 3)
+- Agent facing direction: west (toward (3, 3))
+- Objects in environment:
+  - box, color=red, position=(2, 4)
+- Mission: 'go to the red box'","((4, 3), 2)","forward, forward, left","((2, 3), 1)"
+173,BabyAI-GoToObj-v0,174,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (6, 3)
+- Agent facing direction: north (toward (6, 2))
+- Objects in environment:
+  - box, color=blue, position=(4, 5)
+- Mission: 'go to the blue box'","((6, 3), 3)","left, forward, forward, left, forward","((4, 4), 1)"
+2,BabyAI-GoToObj-v0,3,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 1)
+- Agent facing direction: east (toward (2, 1))
+- Objects in environment:
+  - box, color=red, position=(3, 4)
+- Mission: 'go to the red box'","((1, 1), 0)","forward, forward, right, forward, forward","((3, 3), 1)"
+333,BabyAI-GoToObj-v0,334,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 3)
+- Agent facing direction: east (toward (6, 3))
+- Objects in environment:
+  - ball, color=grey, position=(2, 3)
+- Mission: 'go to the grey ball'","((5, 3), 0)","right, right, forward, forward","((3, 3), 2)"
+410,BabyAI-GoToObj-v0,411,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 3)
+- Agent facing direction: south (toward (2, 4))
+- Objects in environment:
+  - key, color=red, position=(5, 5)
+- Mission: 'go to the red key'","((2, 3), 1)","forward, forward, left, forward, forward","((4, 5), 0)"
+70,BabyAI-GoToObj-v0,71,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 4)
+- Agent facing direction: west (toward (2, 4))
+- Objects in environment:
+  - ball, color=red, position=(5, 5)
+- Mission: 'go to the red ball'","((3, 4), 2)","left, forward, left, forward","((4, 5), 0)"
+209,BabyAI-GoToObj-v0,210,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 5)
+- Agent facing direction: west (toward (1, 5))
+- Objects in environment:
+  - ball, color=red, position=(3, 6)
+- Mission: 'go to the red ball'","((2, 5), 2)","left, forward, left","((2, 6), 0)"
+63,BabyAI-GoToObj-v0,64,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (6, 4)
+- Agent facing direction: east (toward (7, 4))
+- Objects in environment:
+  - key, color=blue, position=(2, 4)
+- Mission: 'go to the blue key'","((6, 4), 0)","right, right, forward, forward, forward","((3, 4), 2)"
+434,BabyAI-GoToObj-v0,435,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 6)
+- Agent facing direction: north (toward (5, 5))
+- Objects in environment:
+  - box, color=grey, position=(1, 3)
+- Mission: 'go to the grey box'","((5, 6), 3)","forward, forward, forward, left, forward, forward, forward","((2, 3), 2)"
+93,BabyAI-GoToObj-v0,94,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 5)
+- Agent facing direction: south (toward (2, 6))
+- Objects in environment:
+  - key, color=blue, position=(4, 1)
+- Mission: 'go to the blue key'","((2, 5), 1)","left, forward, forward, left, forward, forward, forward","((4, 2), 3)"
+486,BabyAI-GoToObj-v0,487,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 4)
+- Agent facing direction: south (toward (4, 5))
+- Objects in environment:
+  - ball, color=green, position=(3, 2)
+- Mission: 'go to the green ball'","((4, 4), 1)","right, forward, right, forward","((3, 3), 3)"
+185,BabyAI-GoToObj-v0,186,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 6)
+- Agent facing direction: west (toward (2, 6))
+- Objects in environment:
+  - key, color=red, position=(4, 5)
+- Mission: 'go to the red key'","((3, 6), 2)","right, forward, right","((3, 5), 0)"
+33,BabyAI-GoToObj-v0,34,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (2, 6)
+- Agent facing direction: east (toward (3, 6))
+- Objects in environment:
+  - ball, color=yellow, position=(4, 5)
+- Mission: 'go to the yellow ball'","((2, 6), 0)","forward, forward, left","((4, 6), 3)"
+77,BabyAI-GoToObj-v0,78,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (5, 3)
+- Agent facing direction: east (toward (6, 3))
+- Objects in environment:
+  - key, color=yellow, position=(4, 1)
+- Mission: 'go to the yellow key'","((5, 3), 0)","left, forward, forward, left","((5, 1), 2)"
+0,BabyAI-GoToObj-v0,1,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 4)
+- Agent facing direction: north (toward (3, 3))
+- Objects in environment:
+  - key, color=yellow, position=(1, 6)
+- Mission: 'go to the yellow key'","((3, 4), 3)","left, forward, forward, left, forward","((1, 5), 1)"
+11,BabyAI-GoToObj-v0,12,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (4, 2)
+- Agent facing direction: north (toward (4, 1))
+- Objects in environment:
+  - key, color=yellow, position=(1, 1)
+- Mission: 'go to the yellow key'","((4, 2), 3)","forward, left, forward, forward","((2, 1), 2)"
+416,BabyAI-GoToObj-v0,417,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (1, 3)
+- Agent facing direction: south (toward (1, 4))
+- Objects in environment:
+  - ball, color=red, position=(3, 1)
+- Mission: 'go to the red ball'","((1, 3), 1)","left, forward, forward, left, forward","((3, 2), 3)"
+22,BabyAI-GoToObj-v0,23,"An agent is in a grid world consisting of one or more rooms. All rooms in the same grid world are squares of identical size and are organized in a square grid layout. Rooms are separated by walls and might contain objects such as keys, balls, and boxes of different colors. Some walls, connecting two adjacent rooms, have doors. Some doors are unlocked, whereas others need to be unlocked with keys of the same color. The agent can perform 6 actions: left (turn left), right (turn right), forward (move forward), pickup (pickup an object), drop (drop an object), and toggle (open/close a door or a box). Only the forward action changes the agent's position in the grid world. Turning left or right changes the agent's orientation only but not the position. The agent cannot move into a cell that is already occupied by an object, even if the object is one it is trying to interact with. Using a coordinate system where the (0, 0) position is the top-left corner of the grid world, necessarily corresponding to a wall, the coordinates follow the format (x, y), with x denoting the horizontal position in the grid and y denoting the vertical position in the grid,
+
+These are the specifics regarding this environment: 
+
+- Number of rooms: 1
+- Size of each room (including walls): 8x8
+- Effective room size (excluding walls): 6x6
+- Total grid size: 8x8
+- Agent initial position: (3, 5)
+- Agent facing direction: south (toward (3, 6))
+- Objects in environment:
+  - ball, color=blue, position=(5, 5)
+- Mission: 'go to the blue ball'","((3, 5), 1)","left, forward","((4, 5), 0)"
