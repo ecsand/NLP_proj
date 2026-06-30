@@ -184,6 +184,11 @@ Beyond logging task-specific qualitative metrics (such as the character reasonin
 * **Runtime (Seconds):** Measures total wall-clock latency from initial state ingestion to terminal validation.
 * **Pass State (passed):** A binary boolean flag confirming whether the final output successfully satisfied the target Pydantic schema contract.
 
+### The Role of Centralized Configuration: `schema.py` and `prompts.py`
+To enforce maximum experimental control and eliminate formatting bias across the matrix, the core infrastructure decouples structural definitions from conversational instructions using two specialized files per domain:
+
+* **`schema.py` (The Structural Contract):** This file defines rigid Pydantic validation classes that programmatically lock in the target data output fields (such as lists of discrete action primitives for BabyBench or categorical indicators for FollowUp). The evaluation framework extracts these parameters via `.model_json_schema()` to ensure that final answers can be cleanly parsed and verified by the automated testing backend, establishing a uniform target expectation for all agent levels. There is variance in how each architecture handles this information: While the Baseline and Planner-Executor frameworks inject these schema definitions directly into their terminal nodes as explicit, unyielding formatting invariants, the multi-turn frameworks test structural resilience differently. In the Solver-Critic architecture, for example, the agent is exposed to the schema requirements but is given room for loose, natural-language iteration before committing a final state. This allows the evaluation framework to measure not just simple syntax adherence, but an architecture's capability to natively navigate structural constraints under varying operational boundaries.
+* **`prompts.py` (The Cognitive Matrix):** This file centralizes the distinct system rules, environmental physics definitions, and character persona instructions required for execution. By isolating these strings from the execution code, distinct graph processing layers—such as the separate Planner, Executor, and Critic nodes—can dynamically ingest independent operational contexts from a unified location, ensuring prompt consistency across all tested architectures.
 ---
 
 ## Results
@@ -209,6 +214,8 @@ First off, it’s easy to conclude that the results don’t support my initial h
 ![Tokens](tokens_consumption_matrix.png)
 
 Why the more advanced frameworks performed better on the “followup” task is worth some speculation. My as-of-yet-unproven hypothesis is that this reasoning task was better suited to the models’ “conversational” framework than others: for instance, I can imagine a back-and-forth on the structures of a conversation from a movie script to be more fruitful than one about the positions of letters in possible words.
+
+Another observation to be made is that desipte the differences in how Solver-Critic and Planner-Executor handle the schema, their results have proven to be qite similar across the board (except for Wordle), suggesting that explicitly forcing an agent to adhere to a schema layout as an upfront, structural blueprint provides no distinct accuracy advantage over exposing the agent to the schema more fluidly during open-ended, natural-language iteration.
 
 However, due to the limitations of my project, these results should be taken with a grain of salt: a larger sample of Wordle target words would surely have yielded more conclusive results, as is the case in the other tasks. Retrospectively, I also think that I should have chosen a dataset better suited to my needs than ARC and that I should have chosen easier “hard” LLM-BabyBench tasks, instead of sampling the hardest ones.
 
